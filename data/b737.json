@@ -1,0 +1,1040 @@
+{
+  "21": {
+    "title": "Air Conditioning",
+    "sub": "Pneumatic / Electronic",
+    "shop": "Pneum.",
+    "int": "OC",
+    "price": "$$",
+    "ad": "4",
+    "desc": "Two ACMs fed by CFM56-7B bleed air. More mechanically conventional than A320 — less digital integration. Pack flow controllers and temperature control valves are primary removal items.",
+    "ads": [
+      {
+        "id": "US-2022-24-09",
+        "d": "Air Conditioning - Cabin Altitude Pressure Switches - Functional Test",
+        "dt": "2023-01-19"
+      },
+      {
+        "id": "US-2021-16-15",
+        "d": "Air Conditioning - Failed Air Conditioning Pack Electronic Flow Control in Aft Cargo Compartment - Dispatch Restrictions for Carriage of Cargo",
+        "dt": "2021-08-09"
+      },
+      {
+        "id": "US-2021-01-07",
+        "d": "Air Conditioning - Environmental Control System / Equipment Cooling System - Inspection / Installation / Modification",
+        "dt": "2021-03-04"
+      },
+      {
+        "id": "US-2020-01-11",
+        "d": "Air Conditioning - Temperature Control Valve / Control Cabin Trim Air Modulating Valve - Replacement",
+        "dt": "2020-01-21"
+      }
+    ],
+    "tags": [
+      {
+        "name": "Pack Flow Control",
+        "lr": true
+      },
+      {
+        "name": "ACM",
+        "lr": true
+      },
+      {
+        "name": "Temp Control Valve",
+        "lr": false
+      },
+      {
+        "name": "Zone Controller",
+        "lr": false
+      },
+      {
+        "name": "On-Condition",
+        "lr": false
+      }
+    ]
+  },
+  "22": {
+    "title": "Auto Flight",
+    "sub": "Avionics / Conventional",
+    "shop": "Avionics",
+    "int": "OC",
+    "price": "$$$",
+    "ad": "6",
+    "desc": "Conventional (non-FBW) autopilot using FCC and MCP. Very different architecture from A320's FCU/FMGC. AFDS is the key system.",
+    "ads": [
+      {
+        "id": "US-2022-21-05",
+        "d": "Auto Flight - Auto-Throttle Computer - Built-in Test Equipment Tests",
+        "dt": "2022-10-28"
+      },
+      {
+        "id": "US-2021-18-17",
+        "d": "Auto Flight - Operational Program Software - Inspection",
+        "dt": "2021-11-18"
+      },
+      {
+        "id": "US-2021-10-07",
+        "d": "Time Limits / Maintenance Checks - Airworthiness Limitations Section Certification Maintenance Requirement - Amendment",
+        "dt": "2021-07-05"
+      },
+      {
+        "id": "US-2021-08-14",
+        "d": "Auto Flight - Flap Position Sensor - Testing",
+        "dt": "2021-05-26"
+      },
+      {
+        "id": "2021-0039R2",
+        "d": "Return to Service",
+        "dt": "2021-02-17"
+      },
+      {
+        "id": "2020-24-02",
+        "d": "Auto flight, Flight controls, and Indicating/recording systems (Auto flight, Flight controls)",
+        "dt": "2020-11-20",
+        "src": "FAA"
+      }
+    ],
+    "tags": [
+      {
+        "name": "FCC",
+        "lr": true
+      },
+      {
+        "name": "MCP",
+        "lr": true
+      },
+      {
+        "name": "AFDS",
+        "lr": false
+      },
+      {
+        "name": "FMC",
+        "lr": false
+      },
+      {
+        "name": "SMYD",
+        "lr": false
+      },
+      {
+        "name": "Avionics Shop",
+        "lr": false
+      }
+    ]
+  },
+  "23": {
+    "title": "Communications",
+    "sub": "RF / Digital",
+    "shop": "Avionics",
+    "int": "OC",
+    "price": "$$",
+    "ad": "0",
+    "desc": "Collins or Honeywell radio suites. VHF transceiver removal rates similar to A320. SATCOM fitment depends on airline configuration.",
+    "ads": [],
+    "tags": [
+      {
+        "name": "VHF Radio",
+        "lr": true
+      },
+      {
+        "name": "HF Transceiver",
+        "lr": true
+      },
+      {
+        "name": "CVR",
+        "lr": false
+      },
+      {
+        "name": "ACARS MU",
+        "lr": false
+      },
+      {
+        "name": "SATCOM",
+        "lr": false
+      }
+    ]
+  },
+  "24": {
+    "title": "Electrical Power",
+    "sub": "AC / DC Systems",
+    "shop": "Electrical",
+    "int": "OC/HT",
+    "price": "$$",
+    "ad": "3",
+    "desc": "Simpler two-bus architecture vs A320's three-bus system. IDG disconnect solenoid failures common on older NG frames due to heat cycling.",
+    "ads": [
+      {
+        "id": "US-2024-06-03",
+        "d": "Electrical Power - P6 Panel / Standby Power Control Unit - Installation",
+        "dt": "2024-04-22"
+      },
+      {
+        "id": "US-2021-09-08",
+        "d": "Flight Deck Metallic Support Panel Assemblies - Modifications",
+        "dt": "2021-04-30"
+      },
+      {
+        "id": "US-2021-07-17",
+        "d": "Electrical Power - Main Landing Gear Wheel Well Electrical Connectors - Inspection",
+        "dt": "2021-04-21"
+      }
+    ],
+    "tags": [
+      {
+        "name": "IDG",
+        "lr": true
+      },
+      {
+        "name": "TR Unit",
+        "lr": true
+      },
+      {
+        "name": "Battery",
+        "lr": false
+      },
+      {
+        "name": "BPCU",
+        "lr": false
+      },
+      {
+        "name": "APU Generator",
+        "lr": false
+      }
+    ]
+  },
+  "25": {
+    "title": "Equipment & Furnishings",
+    "sub": "Mechanical / Composite",
+    "shop": "Cabin Shop",
+    "int": "OC",
+    "price": "$",
+    "ad": "7",
+    "desc": "More standardized cabin than A320, fewer IFE-integrated variants. Ground handling damage to seat tracks is common.",
+    "ads": [
+      {
+        "id": "US-2025-25-04",
+        "d": "Equipment / Furnishings - Escape Slide Assembly - Inspection",
+        "dt": "2025-12-15"
+      },
+      {
+        "id": "US-2024-18-08",
+        "d": "Equipment / Furnishings - Galley Wire Bundle Spiral Wrap Sleeving - Identification / Replacement",
+        "dt": "2024-11-08"
+      },
+      {
+        "id": "US-2024-18-07",
+        "d": "Equipment / Furnishings - Support Brackets of the Air Conditioning Outlet Extrusions between Body Station 360 and BS 907 - Inspections / Modification",
+        "dt": "2024-10-30"
+      },
+      {
+        "id": "US-2021-26-17",
+        "d": "Equipment / Furnishings - Passenger Service Units and Life Vest Panels - Inspection / Modification",
+        "dt": "2022-01-13"
+      },
+      {
+        "id": "US-2020-17-04",
+        "d": "Equipment / Furnishings - Passenger Service Units and Lanyard Assemblies on the Life Vest Panels - Installation",
+        "dt": "2020-08-26"
+      },
+      {
+        "id": "2019-25-55",
+        "d": "Equipment/ Furnishings",
+        "dt": "2020-01-21",
+        "src": "FAA"
+      },
+      {
+        "id": "US-2019-24-15",
+        "d": "Equipment / Furnishings - Head Strike Pads - Replacement",
+        "dt": "2020-01-13"
+      }
+    ],
+    "tags": [
+      {
+        "name": "Seats",
+        "lr": true
+      },
+      {
+        "name": "Galleys",
+        "lr": true
+      },
+      {
+        "name": "Lavatories",
+        "lr": false
+      },
+      {
+        "name": "Overhead Bins",
+        "lr": false
+      },
+      {
+        "name": "ELT",
+        "lr": false
+      },
+      {
+        "name": "Slide Raft",
+        "lr": false
+      }
+    ]
+  },
+  "26": {
+    "title": "Fire Protection",
+    "sub": "Detection / Suppression",
+    "shop": "Avionics/Mech.",
+    "int": "HT",
+    "price": "$$",
+    "ad": "1",
+    "desc": "Kidde continuous element detection loops. Halon suppression in engine nacelles and APU bay. All fire system components are Hard Time.",
+    "ads": [
+      {
+        "id": "2020-21-02",
+        "d": "Fire protection",
+        "dt": "2020-11-19",
+        "src": "FAA"
+      }
+    ],
+    "tags": [
+      {
+        "name": "Detection Loop",
+        "lr": true
+      },
+      {
+        "name": "Smoke Detector",
+        "lr": true
+      },
+      {
+        "name": "Halon Bottle",
+        "lr": false
+      },
+      {
+        "name": "Squib",
+        "lr": false
+      },
+      {
+        "name": "Fire Control Panel",
+        "lr": false
+      },
+      {
+        "name": "Hard Time",
+        "lr": false
+      }
+    ]
+  },
+  "27": {
+    "title": "Flight Controls",
+    "sub": "Hydraulic / Mechanical",
+    "shop": "Hydraulic",
+    "int": "OC/HT",
+    "price": "$$$",
+    "ad": "8",
+    "desc": "Conventional hydraulic-mechanical controls — NOT fly-by-wire. PCUs directly actuate ailerons, elevators, and rudder. Higher mechanical wear rates than A320 FBW system.",
+    "ads": [
+      {
+        "id": "US-2024-23-11",
+        "d": "Flight Controls - Spoiler Control Wire Bundles - Inspection",
+        "dt": "2024-12-17"
+      },
+      {
+        "id": "US-2024-23-03",
+        "d": "Flight Controls - Cruise Thrust Split Monitor (MONFD) of the Autothrottle (A/T) System - Inspection / Replacement",
+        "dt": "2024-12-17"
+      },
+      {
+        "id": "US-2024-03-04",
+        "d": "Flight Controls - Aft Rudder Quadrant - Inspection",
+        "dt": "2024-02-14"
+      },
+      {
+        "id": "US-2022-06-06",
+        "d": "Flight Controls - Rudder Pedal Cover Assembly Fasteners - Modification",
+        "dt": "2022-05-24"
+      },
+      {
+        "id": "US-2021-25-09",
+        "d": "Flight Controls - Angle of Attack Sensor - Inspection /Replacement",
+        "dt": "2022-01-25"
+      },
+      {
+        "id": "US-2021-10-07",
+        "d": "Time Limits / Maintenance Checks - Airworthiness Limitations Section Certification Maintenance Requirement - Amendment",
+        "dt": "2021-07-05"
+      },
+      {
+        "id": "2021-0039R2",
+        "d": "Return to Service",
+        "dt": "2021-02-17"
+      },
+      {
+        "id": "2020-24-02",
+        "d": "Auto flight, Flight controls, and Indicating/recording systems (Auto flight, Flight controls)",
+        "dt": "2020-11-20",
+        "src": "FAA"
+      }
+    ],
+    "tags": [
+      {
+        "name": "PCU",
+        "lr": true
+      },
+      {
+        "name": "SMYD",
+        "lr": true
+      },
+      {
+        "name": "ACE",
+        "lr": false
+      },
+      {
+        "name": "Aileron PCU",
+        "lr": false
+      },
+      {
+        "name": "Elevator PCU",
+        "lr": false
+      },
+      {
+        "name": "Rudder PCU",
+        "lr": false
+      }
+    ]
+  },
+  "28": {
+    "title": "Fuel",
+    "sub": "Mechanical / Electrical",
+    "shop": "Fuel Shop",
+    "int": "HT/OC",
+    "price": "$$",
+    "ad": "9",
+    "desc": "Center tank plus wing tanks. Center tank pump wiring issues have been a recurring AD focus since TWA 800. Very stringent inspection standards.",
+    "ads": [
+      {
+        "id": "US-2023-05-06",
+        "d": "Time Limits / Maintenance Checks - Time Limits Manual / Maintenance Programme - Amendment",
+        "dt": "2023-05-09"
+      },
+      {
+        "id": "US-2023-04-17",
+        "d": "Fuel - Auxiliary Power Unit Fuel Line Shroud / Pressure Switch Wire Clamp - Inspection",
+        "dt": "2023-04-26"
+      },
+      {
+        "id": "US-2021-11-24",
+        "d": "Fuel - Maintenance or Inspection Program - Revision",
+        "dt": "2021-07-08"
+      },
+      {
+        "id": "US-2021-12-13",
+        "d": "Fuel - Automatic Shutoff System - Installation / Inspection",
+        "dt": "2021-07-01"
+      },
+      {
+        "id": "US-2021-02-14",
+        "d": "Fuel - Side of Body Slot - Inspection",
+        "dt": "2021-03-19"
+      },
+      {
+        "id": "US-2020-18-13",
+        "d": "NOT ADOPTED - EASA DECISION ATTACHED",
+        "dt": "2020-10-01"
+      },
+      {
+        "id": "US-2020-14-09",
+        "d": "Fuel - Kathon FP 1.5 Biocide - Removal / Installation / Airplane Flight Manual Revision",
+        "dt": "2020-07-15"
+      },
+      {
+        "id": "US-2019-23-14",
+        "d": "Fuel - Maintenance or Inspection Program - Revision",
+        "dt": "2020-01-17"
+      },
+      {
+        "id": "US-2019-19-10",
+        "d": "Airplane Flight Manual / Minimum Equipment List - Revision / Fuel Crossfeed Valve Operational Check",
+        "dt": "2020-01-14"
+      }
+    ],
+    "tags": [
+      {
+        "name": "Boost Pump",
+        "lr": true
+      },
+      {
+        "name": "FQIS Probe",
+        "lr": true
+      },
+      {
+        "name": "Center Tank Pump",
+        "lr": false
+      },
+      {
+        "name": "Crossfeed Valve",
+        "lr": false
+      }
+    ]
+  },
+  "29": {
+    "title": "Hydraulic Power",
+    "sub": "Hydraulic / Mechanical",
+    "shop": "Hydraulic",
+    "int": "OC",
+    "price": "$$$",
+    "ad": "0",
+    "desc": "Two systems (A and B) at 3,000 PSI. No PTU — standby system is electric pump based. Simpler than A320's three-system setup but less redundancy.",
+    "ads": [],
+    "tags": [
+      {
+        "name": "EDP",
+        "lr": true
+      },
+      {
+        "name": "Electric Motor Pump",
+        "lr": true
+      },
+      {
+        "name": "Standby Pump",
+        "lr": false
+      },
+      {
+        "name": "Reservoir",
+        "lr": false
+      },
+      {
+        "name": "Accumulator",
+        "lr": false
+      }
+    ]
+  },
+  "30": {
+    "title": "Ice & Rain Protection",
+    "sub": "Pneumatic / Electrical",
+    "shop": "Pneum./Avionics",
+    "int": "OC",
+    "price": "$$",
+    "ad": "4",
+    "desc": "Wing anti-ice via bleed air; nacelle anti-ice for engine inlet cowls. No windshield bleed — electrical heating only. Pitot/static and TAT probes electrically heated.",
+    "ads": [
+      {
+        "id": "US-2024-19-06",
+        "d": "Ice/Rain Protection System - Standby Power System Control Unit - Installation / Power Tests",
+        "dt": "2024-11-08"
+      },
+      {
+        "id": "2023-15-05",
+        "d": "Ice and Rain Protection, Powerplant (Ice and Rain Protection, Powerplant)",
+        "dt": "2023-08-25",
+        "src": "FAA"
+      },
+      {
+        "id": "US-2023-06-10",
+        "d": "Ice and Rain Protection / Powerplant - Engine Anti-Ice Exhaust Duct Fasteners - Inspection",
+        "dt": "2023-04-04"
+      },
+      {
+        "id": "US-2021-07-02",
+        "d": "Ice and Rain Protection - Pitot Anti-icing System Components - Inspection / Replacement",
+        "dt": "2021-04-19"
+      }
+    ],
+    "tags": [
+      {
+        "name": "WAI Valve",
+        "lr": true
+      },
+      {
+        "name": "Nacelle AI Valve",
+        "lr": true
+      },
+      {
+        "name": "TAT Probe",
+        "lr": false
+      },
+      {
+        "name": "Pitot Probe",
+        "lr": false
+      },
+      {
+        "name": "Windshield Heater",
+        "lr": false
+      }
+    ]
+  },
+  "31": {
+    "title": "Indicating & Recording",
+    "sub": "Avionics / Digital",
+    "shop": "Avionics",
+    "int": "OC",
+    "price": "$$",
+    "ad": "4",
+    "desc": "EICAS is Boeing's equivalent of A320's ECAM. Honeywell or Collins display units. DU pixel degradation is the primary removal driver.",
+    "ads": [
+      {
+        "id": "US-2024-16-10",
+        "d": "Indicating / Recording System - Aeroplane Flight Manual / Display Unit Software Errors - Installation of New Software",
+        "dt": "2024-10-22"
+      },
+      {
+        "id": "2023-10-02",
+        "d": "Indicating/Recording System, Navigation (Indicating/Recording System, Navigation)",
+        "dt": "2023-05-26",
+        "src": "FAA"
+      },
+      {
+        "id": "2021-0039R2",
+        "d": "Return to Service",
+        "dt": "2021-02-17"
+      },
+      {
+        "id": "2020-24-02",
+        "d": "Auto flight, Flight controls, and Indicating/recording systems (Auto flight, Flight controls)",
+        "dt": "2020-11-20",
+        "src": "FAA"
+      }
+    ],
+    "tags": [
+      {
+        "name": "Display Unit",
+        "lr": true
+      },
+      {
+        "name": "EICAS",
+        "lr": true
+      },
+      {
+        "name": "FDR",
+        "lr": false
+      },
+      {
+        "name": "FDAU",
+        "lr": false
+      },
+      {
+        "name": "Clock",
+        "lr": false
+      }
+    ]
+  },
+  "33": {
+    "title": "Lights",
+    "sub": "Electrical / LED",
+    "shop": "Electrical/Cabin",
+    "int": "OC/HT",
+    "price": "$",
+    "ad": "0",
+    "desc": "Most 737-800 operators have retrofitted LED lighting. Emergency exit lighting is Hard Time. High volume, low cost.",
+    "ads": [],
+    "tags": [
+      {
+        "name": "Nav Light",
+        "lr": true
+      },
+      {
+        "name": "Strobe",
+        "lr": true
+      },
+      {
+        "name": "Landing Light",
+        "lr": false
+      },
+      {
+        "name": "Cabin LED",
+        "lr": false
+      },
+      {
+        "name": "Emergency Light",
+        "lr": false
+      }
+    ]
+  },
+  "34": {
+    "title": "Navigation",
+    "sub": "Avionics / RF",
+    "shop": "Avionics",
+    "int": "OC",
+    "price": "$$$",
+    "ad": "5",
+    "desc": "Honeywell IRS for position and attitude. TCAS II V7.1 required for all APAC operators. IRS gyro drift is the most expensive removal driver.",
+    "ads": [
+      {
+        "id": "US-2025-02-07",
+        "d": "Navigation - Aeroplane Flight Manual - Revision / Software Installation",
+        "dt": "2025-03-12"
+      },
+      {
+        "id": "US-2023-12-13",
+        "d": "Aircraft Flight Manual - Limitations / Operating Procedures - Amendment",
+        "dt": "2023-06-23"
+      },
+      {
+        "id": "US-2023-12-11",
+        "d": "Aircraft Flight Manual - Limitations / Operating Procedures - Amendment",
+        "dt": "2023-06-23"
+      },
+      {
+        "id": "2023-10-02",
+        "d": "Indicating/Recording System, Navigation (Indicating/Recording System, Navigation)",
+        "dt": "2023-05-26",
+        "src": "FAA"
+      },
+      {
+        "id": "2021-0039R2",
+        "d": "Return to Service",
+        "dt": "2021-02-17"
+      }
+    ],
+    "tags": [
+      {
+        "name": "IRS",
+        "lr": true
+      },
+      {
+        "name": "ILS Receiver",
+        "lr": true
+      },
+      {
+        "name": "VOR/DME",
+        "lr": false
+      },
+      {
+        "name": "TCAS Computer",
+        "lr": false
+      },
+      {
+        "name": "Radio Altimeter",
+        "lr": false
+      },
+      {
+        "name": "GPS",
+        "lr": false
+      }
+    ]
+  },
+  "35": {
+    "title": "Oxygen",
+    "sub": "High-Pressure / Chemical",
+    "shop": "Oxygen Shop",
+    "int": "HT",
+    "price": "$$",
+    "ad": "6",
+    "desc": "Same architecture as A320: crew high-pressure cylinders, passenger chemical candles. Slightly fewer passenger mask drops per zone due to narrower cabin.",
+    "ads": [
+      {
+        "id": "US-2024-13-02",
+        "d": "Oxygen - Passenger Service Unit Oxygen Generators - Inspection",
+        "dt": "2024-07-17"
+      },
+      {
+        "id": "US-2023-13-12",
+        "d": "Oxygen - Chemical Oxygen Generators - Replacements",
+        "dt": "2023-08-28"
+      },
+      {
+        "id": "ISR-I-35-2022-12-9",
+        "d": "Supernumerary Oxygen System Mask Replacement",
+        "dt": "2023-02-13"
+      },
+      {
+        "id": "2022-13-18",
+        "d": "Oxygen",
+        "dt": "2022-09-15",
+        "src": "FAA"
+      },
+      {
+        "id": "2021-0135",
+        "d": "Oxygen - Low-Pressure Oxygen Flexible Hoses - Replacement",
+        "dt": "2021-06-02"
+      },
+      {
+        "id": "US-2021-08-04",
+        "d": "Oxygen - Oxygen Mask Stowage Box Unit - Inspection / Replacement",
+        "dt": "2021-04-26"
+      }
+    ],
+    "tags": [
+      {
+        "name": "O2 Cylinder",
+        "lr": true
+      },
+      {
+        "name": "Regulator",
+        "lr": true
+      },
+      {
+        "name": "Crew Mask",
+        "lr": false
+      },
+      {
+        "name": "Passenger Candle",
+        "lr": false
+      },
+      {
+        "name": "Pressure Gauge",
+        "lr": false
+      },
+      {
+        "name": "Hard Time",
+        "lr": false
+      }
+    ]
+  },
+  "36": {
+    "title": "Pneumatic",
+    "sub": "Bleed Air Systems",
+    "shop": "Pneumatic",
+    "int": "OC",
+    "price": "$$",
+    "ad": "1",
+    "desc": "Bleed air from CFM56-7B. Simpler single-stage architecture than A320. PRSOV and HPRSOV are key control valves.",
+    "ads": [
+      {
+        "id": "US-2020-16-51",
+        "d": "[Final Rule] Pneumatic - Engine Bleed Stage 5 Check Valves - Inspection",
+        "dt": "2020-08-11"
+      }
+    ],
+    "tags": [
+      {
+        "name": "PRSOV",
+        "lr": true
+      },
+      {
+        "name": "Bleed Duct",
+        "lr": true
+      },
+      {
+        "name": "Overtemp Switch",
+        "lr": false
+      },
+      {
+        "name": "Stage 5 Valve",
+        "lr": false
+      }
+    ]
+  },
+  "38": {
+    "title": "Water & Waste",
+    "sub": "Plumbing / Mechanical",
+    "shop": "Cabin Shop",
+    "int": "OC",
+    "price": "$",
+    "ad": "0",
+    "desc": "Same functional architecture as A320. Fewer lavatories reduces overall system complexity. Plumbing leaks and waste motor failures most common.",
+    "ads": [],
+    "tags": [
+      {
+        "name": "Water Tank",
+        "lr": true
+      },
+      {
+        "name": "Waste Tank",
+        "lr": true
+      },
+      {
+        "name": "Vacuum Generator",
+        "lr": false
+      },
+      {
+        "name": "Flush Valve",
+        "lr": false
+      }
+    ]
+  },
+  "44": {
+    "title": "Cabin Systems",
+    "sub": "Digital / Electrical",
+    "shop": "Avionics/Cabin",
+    "int": "OC",
+    "price": "$$",
+    "ad": "0",
+    "desc": "Simpler cabin network than A320's CIDS. Many operators have retrofitted IFE post-delivery, creating complex maintenance situations.",
+    "ads": [],
+    "tags": [
+      {
+        "name": "PA Amplifier",
+        "lr": true
+      },
+      {
+        "name": "IFE Server",
+        "lr": true
+      },
+      {
+        "name": "Seat Box",
+        "lr": false
+      },
+      {
+        "name": "Cabin Interphone",
+        "lr": false
+      }
+    ]
+  },
+  "45": {
+    "title": "Central Maintenance",
+    "sub": "Avionics / Software",
+    "shop": "Avionics",
+    "int": "OC",
+    "price": "$$$",
+    "ad": "0",
+    "desc": "CMC accessed via CDU. Boeing's BITE system is less integrated than A320's CFDS — more reliant on individual system BITE.",
+    "ads": [],
+    "tags": [
+      {
+        "name": "CMC",
+        "lr": true
+      },
+      {
+        "name": "CDU",
+        "lr": true
+      },
+      {
+        "name": "BITE",
+        "lr": false
+      },
+      {
+        "name": "Data Loader",
+        "lr": false
+      }
+    ]
+  },
+  "46": {
+    "title": "Information Systems",
+    "sub": "Digital / Network",
+    "shop": "Avionics",
+    "int": "OC",
+    "price": "$$",
+    "ad": "2",
+    "desc": "737-800 was designed before modern connected aircraft standards — many information systems are retrofit rather than OEM-fitted.",
+    "ads": [
+      {
+        "id": "2021-0234R1",
+        "d": "Information Systems - Electronic Flight Bag Universal Serial Bus Receptacle - Modification",
+        "dt": "2023-05-11"
+      },
+      {
+        "id": "2022-15-08",
+        "d": "Information systems",
+        "dt": "2022-08-12",
+        "src": "FAA"
+      }
+    ],
+    "tags": [
+      {
+        "name": "EFB Server",
+        "lr": true
+      },
+      {
+        "name": "ARINC Switch",
+        "lr": true
+      },
+      {
+        "name": "Data Bus",
+        "lr": false
+      },
+      {
+        "name": "Network Router",
+        "lr": false
+      }
+    ]
+  },
+  "49": {
+    "title": "APU",
+    "sub": "Gas Turbine / Electrical",
+    "shop": "APU Shop",
+    "int": "HT",
+    "price": "$$$$",
+    "ad": "0",
+    "desc": "Honeywell GTCP 131-9B in the tail cone. Shop visit costs comparable to A320's GTCP 36-300. Oil consumption trending is the key on-wing health indicator.",
+    "ads": [],
+    "tags": [
+      {
+        "name": "GTCP 131-9B",
+        "lr": true
+      },
+      {
+        "name": "ECU",
+        "lr": true
+      },
+      {
+        "name": "Load Control Valve",
+        "lr": false
+      },
+      {
+        "name": "APU Bleed Valve",
+        "lr": false
+      },
+      {
+        "name": "Hard Time",
+        "lr": false
+      }
+    ]
+  },
+  "52": {
+    "title": "Doors",
+    "sub": "Mechanical / Pneumatic",
+    "shop": "Structural/Cabin",
+    "int": "OC",
+    "price": "$$",
+    "ad": "2",
+    "desc": "Outward-opening plug doors. Overwing exit hatches unique to narrowbodies. Girt bar is safety-critical. Ground handling damage most frequent unscheduled cause.",
+    "ads": [
+      {
+        "id": "US-2024-02-51",
+        "d": "[Final Rule] Doors - Mid-Cabin Door Plug - Inspection",
+        "dt": "2024-01-19"
+      },
+      {
+        "id": "US-2021-01-04",
+        "d": "Doors - Upper Aft Corner Stop Fitting Assembly - Inspection / Replacement",
+        "dt": "2021-03-19"
+      }
+    ],
+    "tags": [
+      {
+        "name": "Cabin Door",
+        "lr": true
+      },
+      {
+        "name": "Cargo Door",
+        "lr": true
+      },
+      {
+        "name": "Overwing Exit",
+        "lr": false
+      },
+      {
+        "name": "Door Seal",
+        "lr": false
+      },
+      {
+        "name": "Girt Bar",
+        "lr": false
+      }
+    ]
+  },
+  "56": {
+    "title": "Windows",
+    "sub": "Structural / Optical",
+    "shop": "Structural",
+    "int": "HT/OC",
+    "price": "$$",
+    "ad": "0",
+    "desc": "Similar windshield design to A320. Cabin window inner pane crazing is the most common finding.",
+    "ads": [],
+    "tags": [
+      {
+        "name": "Windshield",
+        "lr": true
+      },
+      {
+        "name": "Cabin Window",
+        "lr": true
+      },
+      {
+        "name": "Heating Element",
+        "lr": false
+      },
+      {
+        "name": "Inner Ply",
+        "lr": false
+      },
+      {
+        "name": "Transparency",
+        "lr": false
+      }
+    ]
+  }
+}

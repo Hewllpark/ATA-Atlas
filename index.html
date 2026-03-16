@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>ATA Atlas</title>
+<link rel="icon" href="Favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Barlow:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">ATA</div>
+  <h1>Atlas</h1>
+  <span class="sub">// Aircraft Systems Reference</span>
+  <div class="hr">
+    <div class="tabs">
+      <button class="tab on" onclick="switchAC('a320',this)">A320neo</button>
+      <button class="tab" onclick="switchAC('b737',this)">B737-800</button>
+    </div>
+    <div class="slb"><div class="sdot"></div><span id="aclbl">AIRBUS</span></div>
+  </div>
+</header>
+
+<div class="main">
+  <!-- Sidebar (desktop) -->
+  <div class="sidebar" id="sidebar">
+    <div class="slbl">ATA Chapters</div>
+    <ul class="ata-list">
+      <li class="ata-item" onclick="selATA(this,'21')"><span class="ata-num">21</span>Air Conditioning</li>
+      <li class="ata-item" onclick="selATA(this,'22')"><span class="ata-num">22</span>Auto Flight</li>
+      <li class="ata-item" onclick="selATA(this,'23')"><span class="ata-num">23</span>Communications</li>
+      <li class="ata-item" onclick="selATA(this,'24')"><span class="ata-num">24</span>Electrical Power</li>
+      <li class="ata-item" onclick="selATA(this,'25')"><span class="ata-num">25</span>Equipment / Furn.</li>
+      <li class="ata-item" onclick="selATA(this,'26')"><span class="ata-num">26</span>Fire Protection</li>
+      <li class="ata-item" onclick="selATA(this,'27')"><span class="ata-num">27</span>Flight Controls</li>
+      <li class="ata-item" onclick="selATA(this,'28')"><span class="ata-num">28</span>Fuel</li>
+      <li class="ata-item" onclick="selATA(this,'29')"><span class="ata-num">29</span>Hydraulic Power</li>
+      <li class="ata-item" onclick="selATA(this,'30')"><span class="ata-num">30</span>Ice &amp; Rain Prot.</li>
+      <li class="ata-item" onclick="selATA(this,'31')"><span class="ata-num">31</span>Indicating / Rec.</li>
+      <li class="ata-item" onclick="selATA(this,'33')"><span class="ata-num">33</span>Lights</li>
+      <li class="ata-item" onclick="selATA(this,'34')"><span class="ata-num">34</span>Navigation</li>
+      <li class="ata-item" onclick="selATA(this,'35')"><span class="ata-num">35</span>Oxygen</li>
+      <li class="ata-item" onclick="selATA(this,'36')"><span class="ata-num">36</span>Pneumatic</li>
+      <li class="ata-item" onclick="selATA(this,'38')"><span class="ata-num">38</span>Water / Waste</li>
+      <li class="ata-item" onclick="selATA(this,'44')"><span class="ata-num">44</span>Cabin Systems</li>
+      <li class="ata-item" onclick="selATA(this,'45')"><span class="ata-num">45</span>Central Maint.</li>
+      <li class="ata-item" onclick="selATA(this,'46')"><span class="ata-num">46</span>Info Systems</li>
+      <li class="ata-item" onclick="selATA(this,'49')"><span class="ata-num">49</span>APU</li>
+      <li class="ata-item" onclick="selATA(this,'52')"><span class="ata-num">52</span>Doors</li>
+      <li class="ata-item" onclick="selATA(this,'56')"><span class="ata-num">56</span>Windows</li>
+    </ul>
+  </div>
+
+  <!-- Aircraft diagram area -->
+  <div class="dia" id="dia">
+    <button class="toggle-btn toggle-sb" id="togSB" onclick="toggleSidebar()" title="Toggle ATA list">&#9664;</button>
+    <button class="toggle-btn toggle-pn" id="togPN" onclick="togglePanel()" title="Toggle detail panel">&#9654;</button>
+    <div class="vctrl">
+      <div class="vtabs">
+        <button class="tab on" onclick="switchView('side',this)">SIDE</button>
+        <button class="tab" onclick="switchView('top',this)">TOP</button>
+      </div>
+    </div>
+    <div class="cwrap" id="cwrap"><div class="cinner" id="cinner"></div></div>
+    <div class="schem" id="schem"><svg id="schemSVG" viewBox="0 0 720 260" style="width:88%;max-width:650px;"></svg></div>
+    <div class="zhint">SCROLL TO ZOOM &nbsp;&middot;&nbsp; DRAG TO PAN &nbsp;&middot;&nbsp; R TO RESET</div>
+  </div>
+
+  <!-- Detail panel (desktop) -->
+  <div class="panel" id="panel">
+    <div class="pempty" id="pempty"><div class="pempty-ico">&#9992;</div><p>SELECT A SYSTEM<br>TO VIEW DATA</p></div>
+    <div class="pcon" id="pcon">
+      <div class="phd"><div class="pbadge" id="pbadge"></div><div class="ptit" id="ptit"></div><div class="psub2" id="psub2"></div></div>
+      <div class="psec"><div class="psec-t">Overview</div><div class="pdesc" id="pdesc"></div></div>
+      <div class="psec"><div class="psec-t">At a Glance</div>
+        <div class="sgrid">
+          <div class="sbox"><div class="sval" id="pshop"></div><div class="slbl2">Shop</div></div>
+          <div class="sbox"><div class="sval" id="pint"></div><div class="slbl2">Maint. Basis</div></div>
+          <div class="sbox"><div class="sval" id="pprice"></div><div class="slbl2">Cost Tier</div></div>
+          <div class="sbox"><div class="sval" id="pad"></div><div class="slbl2">Est. ADs <span class="iico">?<span class="tip">Airworthiness Directive: mandatory safety instruction by FAA/EASA. Non-compliance means grounding.</span></span></div></div>
+        </div>
+      </div>
+      <div class="psec"><div class="psec-t">AD Frequency (2020–2025)</div><div class="mchart" id="pchart"></div></div>
+      <div class="psec" id="pads-sec"><div class="psec-t">ADs (EASA/FAA)</div><div class="adlist" id="pads"></div></div>
+      <div class="psec"><div class="psec-t">Key LRU / Components</div><div class="taglist" id="ptags"></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- Mobile bottom sheet -->
+<div class="bsheet" id="bsheet">
+  <div class="bs-handle" id="bsHandle"><div class="bs-handle-bar"></div></div>
+  <div class="bs-header">
+    <button class="bs-back" id="bsBack" onclick="bsShowList()">&#9664; LIST</button>
+    <div class="bs-title" id="bsTitle">ATA Chapters</div>
+  </div>
+  <div class="bs-body" id="bsBody">
+    <ul class="bs-ata-list" id="bsAtaList"></ul>
+    <div class="bs-panel" id="bsPanel"></div>
+  </div>
+</div>
+<div class="m-hint">PINCH TO ZOOM · DRAG TO PAN</div>
+
+<script src="js/aircraft_views.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

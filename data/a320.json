@@ -1,0 +1,1037 @@
+{
+  "21": {
+    "title": "Air Conditioning",
+    "sub": "Pneumatic / Electronic",
+    "shop": "Pneum.",
+    "int": "OC",
+    "price": "$$",
+    "ad": "0",
+    "desc": "Regulates cabin temperature and pressure via Air Cycle Machines (ACMs) fed by engine bleed air. One of the highest shop-visit-frequency systems in narrowbody MRO. ACM bearing wear and pack valve fatigue are the primary removal drivers.",
+    "ads": [],
+    "tags": [
+      {
+        "name": "Pack Valve",
+        "lr": true
+      },
+      {
+        "name": "ACM",
+        "lr": true
+      },
+      {
+        "name": "Heat Exchanger",
+        "lr": false
+      },
+      {
+        "name": "Ozone Converter",
+        "lr": false
+      },
+      {
+        "name": "Temp Controller",
+        "lr": false
+      },
+      {
+        "name": "On-Condition",
+        "lr": false
+      }
+    ]
+  },
+  "22": {
+    "title": "Auto Flight",
+    "sub": "Avionics / Software",
+    "shop": "Avionics",
+    "int": "OC",
+    "price": "$$$",
+    "ad": "1",
+    "desc": "Controls autopilot, autothrust, and flight management via FMGC and FCU. Software updates are the most common maintenance action — no physical removal required.",
+    "ads": [
+      {
+        "id": "2024-0091R1",
+        "d": "Aircraft Flight Manual / Section Limitations - Amendment / Auto Flight - New Flight Guidance Standard - Modification",
+        "dt": "2024-05-30"
+      }
+    ],
+    "tags": [
+      {
+        "name": "FCU",
+        "lr": true
+      },
+      {
+        "name": "FMGC",
+        "lr": true
+      },
+      {
+        "name": "FAC",
+        "lr": false
+      },
+      {
+        "name": "ELAC",
+        "lr": false
+      },
+      {
+        "name": "SEC",
+        "lr": false
+      },
+      {
+        "name": "Avionics Shop",
+        "lr": false
+      }
+    ]
+  },
+  "23": {
+    "title": "Communications",
+    "sub": "RF / Digital",
+    "shop": "Avionics",
+    "int": "OC",
+    "price": "$$",
+    "ad": "3",
+    "desc": "VHF/HF radios, ACARS, SATCOM, and CVR. VHF transceivers are the most frequently removed LRU. ACARS links the aircraft to airline ops in real time.",
+    "ads": [
+      {
+        "id": "2025-0118R1",
+        "d": "Aircraft Flight Manual - Amendment / Communications - Digital Radio and Audio Integrating Management System - Modification",
+        "dt": "2025-07-15"
+      },
+      {
+        "id": "2022-0159-CN",
+        "d": "CANCELLED: Communications - Passenger Address System / Cabin Intercommunication Data System - Director 1 Replacement",
+        "dt": "2022-08-04"
+      },
+      {
+        "id": "2020-0155",
+        "d": "Communications / Cabin Systems - Removable Display Unit and Display Docking Station Attachment Interface - Operational Restriction / Inspection",
+        "dt": "2020-07-14"
+      }
+    ],
+    "tags": [
+      {
+        "name": "VHF Radio",
+        "lr": true
+      },
+      {
+        "name": "HF Transceiver",
+        "lr": true
+      },
+      {
+        "name": "SELCAL",
+        "lr": false
+      },
+      {
+        "name": "CVR",
+        "lr": false
+      },
+      {
+        "name": "ACARS MU",
+        "lr": false
+      },
+      {
+        "name": "SATCOM",
+        "lr": false
+      }
+    ]
+  },
+  "24": {
+    "title": "Electrical Power",
+    "sub": "AC / DC Systems",
+    "shop": "Electrical",
+    "int": "OC/HT",
+    "price": "$$",
+    "ad": "3",
+    "desc": "IDGs provide primary AC power. TR units convert AC to 28V DC. IDG oil leaks are the most common unscheduled removal cause on the A320.",
+    "ads": [
+      {
+        "id": "US-2024-11-01",
+        "d": "Electrical Power - Nickel-Cadmium Batteries during Aeroplane Parking or Storage - Replacement",
+        "dt": "2024-06-26"
+      },
+      {
+        "id": "2023-0196",
+        "d": "Electrical Power - Nickel-Cadmium Rechargeable Batteries - Replacement",
+        "dt": "2023-11-10"
+      },
+      {
+        "id": "2023-0019-CN",
+        "d": "CANCELLED: Electrical Power System - ARTUS Transfo-Rectifier - Replacement",
+        "dt": "2023-01-20"
+      }
+    ],
+    "tags": [
+      {
+        "name": "IDG",
+        "lr": true
+      },
+      {
+        "name": "TR Unit",
+        "lr": true
+      },
+      {
+        "name": "Battery",
+        "lr": false
+      },
+      {
+        "name": "Static Inverter",
+        "lr": false
+      },
+      {
+        "name": "BPCU",
+        "lr": false
+      },
+      {
+        "name": "GCU",
+        "lr": false
+      }
+    ]
+  },
+  "25": {
+    "title": "Equipment & Furnishings",
+    "sub": "Mechanical / Composite",
+    "shop": "Cabin Shop",
+    "int": "OC",
+    "price": "$",
+    "ad": "11",
+    "desc": "Seats, galleys, lavatories, overhead bins, and emergency equipment. High volume due to cabin wear and refurb cycles. IFE-integrated seats are increasingly complex.",
+    "ads": [
+      {
+        "id": "2025-0248",
+        "d": "Equipment / Furnishings - Overhead Stowage Compartments - Inspection / Repair",
+        "dt": "2025-11-06"
+      },
+      {
+        "id": "2025-0237",
+        "d": "Equipment / Furnishings - 80 VU Rack Attachments - Inspection / Repair",
+        "dt": "2025-10-27"
+      },
+      {
+        "id": "2025-0083",
+        "d": "Equipment/Furnishings - Cargo Bulkhead Frame 24A Vertical Members - Inspection",
+        "dt": "2025-04-14"
+      },
+      {
+        "id": "2019-0069R2",
+        "d": "Equipment / Furnishings - Overhead Stowage Compartments - Modification",
+        "dt": "2024-08-05"
+      },
+      {
+        "id": "2023-0029",
+        "d": "Equipment / Furnishings - Galley / Container End Stop - Replacement",
+        "dt": "2023-02-01"
+      },
+      {
+        "id": "2021-0166R1",
+        "d": "Equipment / Furnishings - Passenger Seats - Inspection",
+        "dt": "2022-12-22"
+      },
+      {
+        "id": "2022-0160-CN",
+        "d": "CANCELLED: Equipment / Furnishings - Overwing Escape Slide - Inspection",
+        "dt": "2022-08-04"
+      },
+      {
+        "id": "2020-0236-CN",
+        "d": "CANCELLED: Equipment / Furnishings - Emergency Escape Slide / Raft Inflation Reservoir - Pressure Check",
+        "dt": "2022-05-16"
+      },
+      {
+        "id": "2021-0279",
+        "d": "Equipment / Furnishings - Doghouse Placard - Installation",
+        "dt": "2021-12-15"
+      },
+      {
+        "id": "2020-0122",
+        "d": "Equipment / Furnishings - Overhead Stowage Compartment Fixation Brackets - Inspection",
+        "dt": "2020-05-29"
+      },
+      {
+        "id": "2020-0103",
+        "d": "Equipment / Furnishings - Emergency Locator Transmitter Protection - Modifications",
+        "dt": "2020-05-08"
+      }
+    ],
+    "tags": [
+      {
+        "name": "Seats",
+        "lr": true
+      },
+      {
+        "name": "Galleys",
+        "lr": true
+      },
+      {
+        "name": "Lavatories",
+        "lr": false
+      },
+      {
+        "name": "Overhead Bins",
+        "lr": false
+      },
+      {
+        "name": "ELT",
+        "lr": false
+      },
+      {
+        "name": "Slide Raft",
+        "lr": false
+      }
+    ]
+  },
+  "26": {
+    "title": "Fire Protection",
+    "sub": "Detection / Suppression",
+    "shop": "Avionics/Mech.",
+    "int": "HT",
+    "price": "$$",
+    "ad": "4",
+    "desc": "Detects and suppresses fires in APU, cargo holds, and lavatories via continuous loop sensors. Most components are Hard Time — replaced at fixed intervals.",
+    "ads": [
+      {
+        "id": "2025-0274",
+        "d": "Fire Protection - Fire Panel - Inspection",
+        "dt": "2025-12-11"
+      },
+      {
+        "id": "US-2022-04-08",
+        "d": "Fire Protection / Doors - Cargo Door Seals - Replacement / Operational Limitation / Placard Installation",
+        "dt": "2022-03-28"
+      },
+      {
+        "id": "2021-0049",
+        "d": "Fire Protection - Operational Limitation Doors - Cargo Door Seals - Cleaning / Greasing / Replacement",
+        "dt": "2021-02-18"
+      },
+      {
+        "id": "2019-0279R1",
+        "d": "Fire Protection - Cargo Compartment Fire Extinguishing Pipes - Inspection / Modification",
+        "dt": "2020-02-05"
+      }
+    ],
+    "tags": [
+      {
+        "name": "Fire Detector Loop",
+        "lr": true
+      },
+      {
+        "name": "Smoke Detector",
+        "lr": true
+      },
+      {
+        "name": "Halon Bottle",
+        "lr": false
+      },
+      {
+        "name": "Squib",
+        "lr": false
+      },
+      {
+        "name": "FDAU",
+        "lr": false
+      },
+      {
+        "name": "Hard Time",
+        "lr": false
+      }
+    ]
+  },
+  "27": {
+    "title": "Flight Controls",
+    "sub": "Hydraulic / FBW",
+    "shop": "Hydraulic",
+    "int": "OC/HT",
+    "price": "$$$",
+    "ad": "4",
+    "desc": "Primary and secondary flight surfaces via fly-by-wire computers (ELAC, SEC, FAC). Highest AD-density system. Actuator seal degradation and bushing wear are the most common failure modes.",
+    "ads": [
+      {
+        "id": "2025-0041",
+        "d": "Flight Controls - Trimmable Horizontal Stabilizer Actuator - Modification",
+        "dt": "2025-02-18"
+      },
+      {
+        "id": "2024-0203",
+        "d": "Flight Controls - Trimmable Horizontal Stabilizer Actuator - Replacement",
+        "dt": "2024-10-22"
+      },
+      {
+        "id": "2017-0237R1",
+        "d": "Flight Controls - Trimmable Horizontal Stabilizer Actuator - Modification",
+        "dt": "2022-06-08"
+      },
+      {
+        "id": "2022-0028",
+        "d": "Aircraft Flight Manual / Section Normal Procedures - Amendment / Navigation - Master Minimum Equipment List - Integrated Standby Instrument System - Amendment / Flight Controls - Elevator Aileron Computer System - Modification",
+        "dt": "2022-02-22"
+      }
+    ],
+    "tags": [
+      {
+        "name": "ELAC",
+        "lr": true
+      },
+      {
+        "name": "SEC",
+        "lr": true
+      },
+      {
+        "name": "Aileron Actuator",
+        "lr": false
+      },
+      {
+        "name": "Elevator Actuator",
+        "lr": false
+      },
+      {
+        "name": "Rudder PCU",
+        "lr": false
+      },
+      {
+        "name": "SFCC",
+        "lr": false
+      },
+      {
+        "name": "Spoiler",
+        "lr": false
+      }
+    ]
+  },
+  "28": {
+    "title": "Fuel",
+    "sub": "Mechanical / Electrical",
+    "shop": "Fuel Shop",
+    "int": "HT/OC",
+    "price": "$$",
+    "ad": "5",
+    "desc": "Three tanks: left wing, right wing, center. Pump impeller cracking and FQMS probe bonding failures are the most safety-critical defect modes.",
+    "ads": [
+      {
+        "id": "2023-0106R1",
+        "d": "Fuel - Fuel Pump - Inspection / Replacement",
+        "dt": "2023-07-18"
+      },
+      {
+        "id": "2022-0185",
+        "d": "Fuel - Engine Low Pressure Shut Off Valve Electrical Harness Routing - Modification",
+        "dt": "2022-09-05"
+      },
+      {
+        "id": "2021-0115R1",
+        "d": "Fuel - Pumps - Replacement",
+        "dt": "2021-07-05"
+      },
+      {
+        "id": "2020-0176",
+        "d": "Fuel - Flight with Fuel and KATHON FP 1.5 Biocide Mixture - Prohibition",
+        "dt": "2020-08-05"
+      },
+      {
+        "id": "2020-0148",
+        "d": "Fuel - Low Pressure Shut Off Valve - Inspection",
+        "dt": "2020-07-06"
+      }
+    ],
+    "tags": [
+      {
+        "name": "Boost Pump",
+        "lr": true
+      },
+      {
+        "name": "FQMS Probe",
+        "lr": true
+      },
+      {
+        "name": "Crossfeed Valve",
+        "lr": false
+      },
+      {
+        "name": "Refuel Panel",
+        "lr": false
+      },
+      {
+        "name": "Level Sensor",
+        "lr": false
+      }
+    ]
+  },
+  "29": {
+    "title": "Hydraulic Power",
+    "sub": "Hydraulic / Mechanical",
+    "shop": "Hydraulic",
+    "int": "OC",
+    "price": "$$$",
+    "ad": "2",
+    "desc": "Three independent systems (Green, Blue, Yellow) at 3,000 PSI. PTU allows cross-system pressurization without fluid transfer. Contamination and seal degradation are primary drivers.",
+    "ads": [
+      {
+        "id": "2021-0177R3",
+        "d": "Hydraulic Power - Pylon / Engine Interface Rods - Inspection / Replacement",
+        "dt": "2025-07-15"
+      },
+      {
+        "id": "2006-0135-CN",
+        "d": "CANCELLED: Hydraulic Power - Ram Air Turbine - Speed Limitation",
+        "dt": "2022-11-23"
+      }
+    ],
+    "tags": [
+      {
+        "name": "EDP",
+        "lr": true
+      },
+      {
+        "name": "EMP",
+        "lr": true
+      },
+      {
+        "name": "PTU",
+        "lr": false
+      },
+      {
+        "name": "Reservoir",
+        "lr": false
+      },
+      {
+        "name": "Accumulator",
+        "lr": false
+      },
+      {
+        "name": "Pressure Filter",
+        "lr": false
+      }
+    ]
+  },
+  "30": {
+    "title": "Ice & Rain Protection",
+    "sub": "Pneumatic / Electrical",
+    "shop": "Pneum./Avionics",
+    "int": "OC",
+    "price": "$$",
+    "ad": "1",
+    "desc": "Wing leading edge anti-ice via hot bleed air, probes via electrical heaters. WAI valve faults can be silent — system appears active but provides no protection.",
+    "ads": [
+      {
+        "id": "2022-0165R1",
+        "d": "Aircraft Flight Manual - Section Abnormal Procedures - Amendment; Ice and Rain Protection / Pneumatic - MMEL Amendment; Pneumatic - Bleed Monitoring Computer Electrical Connection - Modification",
+        "dt": "2023-02-28"
+      }
+    ],
+    "tags": [
+      {
+        "name": "WAI Valve",
+        "lr": true
+      },
+      {
+        "name": "TAT Probe",
+        "lr": true
+      },
+      {
+        "name": "Pitot Probe",
+        "lr": false
+      },
+      {
+        "name": "Windshield Heater",
+        "lr": false
+      },
+      {
+        "name": "AOA Sensor",
+        "lr": false
+      }
+    ]
+  },
+  "31": {
+    "title": "Indicating & Recording",
+    "sub": "Avionics / Digital",
+    "shop": "Avionics",
+    "int": "OC",
+    "price": "$$",
+    "ad": "0",
+    "desc": "EFIS and ECAM display system. ECAM monitors all aircraft systems and alerts crew. FDR mandatory for accident investigation. Display Units are frequently replaced due to pixel degradation.",
+    "ads": [],
+    "tags": [
+      {
+        "name": "Display Unit",
+        "lr": true
+      },
+      {
+        "name": "ECAM",
+        "lr": true
+      },
+      {
+        "name": "FDR",
+        "lr": false
+      },
+      {
+        "name": "DFDRS",
+        "lr": false
+      },
+      {
+        "name": "SDAC",
+        "lr": false
+      },
+      {
+        "name": "Clock",
+        "lr": false
+      }
+    ]
+  },
+  "33": {
+    "title": "Lights",
+    "sub": "Electrical / LED",
+    "shop": "Electrical/Cabin",
+    "int": "OC/HT",
+    "price": "$",
+    "ad": "0",
+    "desc": "Navigation lights, landing lights, strobes, cabin LEDs, emergency floor path lighting. Emergency exit lighting is Hard Time due to safety criticality.",
+    "ads": [],
+    "tags": [
+      {
+        "name": "Nav Light",
+        "lr": true
+      },
+      {
+        "name": "Strobe",
+        "lr": true
+      },
+      {
+        "name": "Landing Light",
+        "lr": false
+      },
+      {
+        "name": "Cabin LED",
+        "lr": false
+      },
+      {
+        "name": "Emergency Light",
+        "lr": false
+      }
+    ]
+  },
+  "34": {
+    "title": "Navigation",
+    "sub": "Avionics / RF",
+    "shop": "Avionics",
+    "int": "OC",
+    "price": "$$$",
+    "ad": "1",
+    "desc": "ADIRU for position/attitude, ILS for precision approach, TCAS for traffic avoidance. Radio Altimeter critical for CATIII autoland. ADIRU laser gyro drift is the most expensive removal driver.",
+    "ads": [
+      {
+        "id": "2022-0028",
+        "d": "Aircraft Flight Manual / Section Normal Procedures - Amendment / Navigation - Master Minimum Equipment List - Integrated Standby Instrument System - Amendment / Flight Controls - Elevator Aileron Computer System - Modification",
+        "dt": "2022-02-22"
+      }
+    ],
+    "tags": [
+      {
+        "name": "ADIRU",
+        "lr": true
+      },
+      {
+        "name": "ILS Receiver",
+        "lr": true
+      },
+      {
+        "name": "VOR/DME",
+        "lr": false
+      },
+      {
+        "name": "TCAS Computer",
+        "lr": false
+      },
+      {
+        "name": "Radio Altimeter",
+        "lr": false
+      },
+      {
+        "name": "GPS",
+        "lr": false
+      },
+      {
+        "name": "MMR",
+        "lr": false
+      }
+    ]
+  },
+  "35": {
+    "title": "Oxygen",
+    "sub": "High-Pressure / Chemical",
+    "shop": "Oxygen Shop",
+    "int": "HT",
+    "price": "$$",
+    "ad": "4",
+    "desc": "Crew oxygen from high-pressure cylinders; passenger oxygen from chemical perchlorate candles. Cylinders have fixed hydrostatic test interval.",
+    "ads": [
+      {
+        "id": "2024-0198",
+        "d": "Oxygen - Chemical Oxygen Generators - Replacement",
+        "dt": "2024-10-18"
+      },
+      {
+        "id": "2024-0197",
+        "d": "Oxygen - SafeLav Gaseous Oxygen Container - Replacement",
+        "dt": "2024-10-18"
+      },
+      {
+        "id": "2020-0104R1-CN",
+        "d": "CANCELLED: Oxygen - Oxygen Supply Solenoid Valve - Inspection / Replacement",
+        "dt": "2024-08-30"
+      },
+      {
+        "id": "2021-0180-CN",
+        "d": "CANCELLED: Oxygen - Crew and Passenger Oxygen Cylinders - Inspection / Replacement",
+        "dt": "2023-09-05"
+      }
+    ],
+    "tags": [
+      {
+        "name": "O2 Cylinder",
+        "lr": true
+      },
+      {
+        "name": "Regulator",
+        "lr": true
+      },
+      {
+        "name": "Crew Mask",
+        "lr": false
+      },
+      {
+        "name": "Passenger Candle",
+        "lr": false
+      },
+      {
+        "name": "Pressure Indicator",
+        "lr": false
+      },
+      {
+        "name": "Hard Time",
+        "lr": false
+      }
+    ]
+  },
+  "36": {
+    "title": "Pneumatic",
+    "sub": "Bleed Air Systems",
+    "shop": "Pneumatic",
+    "int": "OC",
+    "price": "$$",
+    "ad": "3",
+    "desc": "Manages hot high-pressure bleed air feeding Air Conditioning, pressurization, wing anti-ice, and engine starting. PRSOV is the key control component.",
+    "ads": [
+      {
+        "id": "2025-0096",
+        "d": "Aircraft Flight Manual - Section Limitations - Amendment / Master Minimum Equipment List - Amendment / Pneumatic - High Pressure Bleed Valve - Replacement",
+        "dt": "2025-04-28"
+      },
+      {
+        "id": "2024-0196",
+        "d": "Pneumatic - Overheat Detection System Sensing Elements - Inspection",
+        "dt": "2024-10-18"
+      },
+      {
+        "id": "2022-0165R1",
+        "d": "Aircraft Flight Manual - Section Abnormal Procedures - Amendment; Ice and Rain Protection / Pneumatic - MMEL Amendment; Pneumatic - Bleed Monitoring Computer Electrical Connection - Modification",
+        "dt": "2023-02-28"
+      }
+    ],
+    "tags": [
+      {
+        "name": "PRSOV",
+        "lr": true
+      },
+      {
+        "name": "HPRSOV",
+        "lr": true
+      },
+      {
+        "name": "Bleed Valve",
+        "lr": false
+      },
+      {
+        "name": "FAV",
+        "lr": false
+      },
+      {
+        "name": "Bleed Duct",
+        "lr": false
+      },
+      {
+        "name": "Overheat Detector",
+        "lr": false
+      }
+    ]
+  },
+  "38": {
+    "title": "Water & Waste",
+    "sub": "Plumbing / Mechanical",
+    "shop": "Cabin Shop",
+    "int": "OC",
+    "price": "$",
+    "ad": "0",
+    "desc": "Potable water supply and vacuum waste collection. Plumbing leaks and waste motor failures are most common.",
+    "ads": [],
+    "tags": [
+      {
+        "name": "Water Tank",
+        "lr": true
+      },
+      {
+        "name": "Waste Tank",
+        "lr": true
+      },
+      {
+        "name": "Vacuum Generator",
+        "lr": false
+      },
+      {
+        "name": "Flush Valve",
+        "lr": false
+      },
+      {
+        "name": "Water Heater",
+        "lr": false
+      }
+    ]
+  },
+  "44": {
+    "title": "Cabin Systems",
+    "sub": "Digital / Electrical",
+    "shop": "Avionics/Cabin",
+    "int": "OC",
+    "price": "$$",
+    "ad": "2",
+    "desc": "PA system, IFE, cabin lighting, crew call. CIDS is the central A320 controller. IFE seat boxes are highest-volume removal item due to passenger wear.",
+    "ads": [
+      {
+        "id": "2025-0120",
+        "d": "Cabin Systems - Antenna Adapter Plate - Inspection",
+        "dt": "2025-05-26"
+      },
+      {
+        "id": "2020-0155",
+        "d": "Communications / Cabin Systems - Removable Display Unit and Display Docking Station Attachment Interface - Operational Restriction / Inspection",
+        "dt": "2020-07-14"
+      }
+    ],
+    "tags": [
+      {
+        "name": "CIDS",
+        "lr": true
+      },
+      {
+        "name": "PA Amplifier",
+        "lr": true
+      },
+      {
+        "name": "IFE Server",
+        "lr": false
+      },
+      {
+        "name": "Seat Box",
+        "lr": false
+      },
+      {
+        "name": "Cabin Interphone",
+        "lr": false
+      }
+    ]
+  },
+  "45": {
+    "title": "Central Maintenance",
+    "sub": "Avionics / Software",
+    "shop": "Avionics",
+    "int": "OC",
+    "price": "$$$",
+    "ad": "0",
+    "desc": "FDIMU/CMC collects fault data from all systems. Accessed via MCDU as CFDS on A320. Maintenance crews pull fault codes before component removal.",
+    "ads": [],
+    "tags": [
+      {
+        "name": "FDIMU",
+        "lr": true
+      },
+      {
+        "name": "MCDU",
+        "lr": true
+      },
+      {
+        "name": "CFDS",
+        "lr": false
+      },
+      {
+        "name": "CMC",
+        "lr": false
+      },
+      {
+        "name": "Data Loader",
+        "lr": false
+      }
+    ]
+  },
+  "46": {
+    "title": "Information Systems",
+    "sub": "Digital / Network",
+    "shop": "Avionics",
+    "int": "OC",
+    "price": "$$",
+    "ad": "1",
+    "desc": "EFB infrastructure, airport moving map, ARINC 429/629 data buses. Cybersecurity considerations increasingly drive AD activity in this domain.",
+    "ads": [
+      {
+        "id": "2021-0234R1",
+        "d": "Information Systems - Electronic Flight Bag Universal Serial Bus Receptacle - Modification",
+        "dt": "2023-05-11"
+      }
+    ],
+    "tags": [
+      {
+        "name": "EFB Server",
+        "lr": true
+      },
+      {
+        "name": "ARINC Switch",
+        "lr": true
+      },
+      {
+        "name": "Data Bus",
+        "lr": false
+      },
+      {
+        "name": "Network Router",
+        "lr": false
+      }
+    ]
+  },
+  "49": {
+    "title": "APU",
+    "sub": "Gas Turbine / Electrical",
+    "shop": "APU Shop",
+    "int": "HT",
+    "price": "$$$$",
+    "ad": "0",
+    "desc": "GTCP 36-300 gas turbine in tail cone. Shop visits comparable in cost to a minor engine event. Turbine blade creep and oil system degradation are primary removal drivers.",
+    "ads": [],
+    "tags": [
+      {
+        "name": "GTCP 36-300",
+        "lr": true
+      },
+      {
+        "name": "ECB",
+        "lr": true
+      },
+      {
+        "name": "Load Control Valve",
+        "lr": false
+      },
+      {
+        "name": "APU Bleed Valve",
+        "lr": false
+      },
+      {
+        "name": "Fuel Control",
+        "lr": false
+      },
+      {
+        "name": "Hard Time",
+        "lr": false
+      }
+    ]
+  },
+  "52": {
+    "title": "Doors",
+    "sub": "Mechanical / Pneumatic",
+    "shop": "Structural/Cabin",
+    "int": "OC",
+    "price": "$$",
+    "ad": "5",
+    "desc": "Cabin doors are plug-type. Girt bar (slide arming) is safety-critical. Ground handling damage is the most frequent unscheduled maintenance cause.",
+    "ads": [
+      {
+        "id": "2023-0014",
+        "d": "Doors - On-board Entrance Stairs / Motoreductor Units - Replacement",
+        "dt": "2023-01-18"
+      },
+      {
+        "id": "2022-0213R1",
+        "d": "Doors - Passenger Door / External Handle Mechanism - Cleaning / Lubrication",
+        "dt": "2022-11-08"
+      },
+      {
+        "id": "G-2022-0007",
+        "d": "Doors - Emergency Exit - Functional Check",
+        "dt": "2022-04-13"
+      },
+      {
+        "id": "US-2022-04-08",
+        "d": "Fire Protection / Doors - Cargo Door Seals - Replacement / Operational Limitation / Placard Installation",
+        "dt": "2022-03-28"
+      },
+      {
+        "id": "2021-0049",
+        "d": "Fire Protection - Operational Limitation Doors - Cargo Door Seals - Cleaning / Greasing / Replacement",
+        "dt": "2021-02-18"
+      }
+    ],
+    "tags": [
+      {
+        "name": "Cabin Door",
+        "lr": true
+      },
+      {
+        "name": "Cargo Door",
+        "lr": true
+      },
+      {
+        "name": "Door Seal",
+        "lr": false
+      },
+      {
+        "name": "Girt Bar",
+        "lr": false
+      },
+      {
+        "name": "Hinge Fitting",
+        "lr": false
+      },
+      {
+        "name": "Actuator",
+        "lr": false
+      }
+    ]
+  },
+  "56": {
+    "title": "Windows",
+    "sub": "Structural / Optical",
+    "shop": "Structural",
+    "int": "HT/OC",
+    "price": "$$",
+    "ad": "1",
+    "desc": "Multi-ply heated windshields as structural pressure vessel components. Delamination and ply separation are the key defect modes.",
+    "ads": [
+      {
+        "id": "2021-0111R1",
+        "d": "Windows - Windshields - Inspection",
+        "dt": "2021-08-05"
+      }
+    ],
+    "tags": [
+      {
+        "name": "Windshield",
+        "lr": true
+      },
+      {
+        "name": "Cabin Window",
+        "lr": true
+      },
+      {
+        "name": "Heating Element",
+        "lr": false
+      },
+      {
+        "name": "Inner Ply",
+        "lr": false
+      },
+      {
+        "name": "Outer Ply",
+        "lr": false
+      }
+    ]
+  }
+}

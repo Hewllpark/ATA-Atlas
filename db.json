@@ -1,0 +1,1968 @@
+{
+  "a320": {
+    "21": {
+      "title": "Air Conditioning",
+      "sub": "Pneumatic / Electronic",
+      "shop": "Pneum.",
+      "int": "OC",
+      "price": "$$",
+      "ad": "12",
+      "desc": "Regulates cabin temperature and pressure via Air Cycle Machines (ACMs) fed by engine bleed air. One of the highest shop-visit-frequency systems in narrowbody MRO. ACM bearing wear and pack valve fatigue are the primary removal drivers.",
+      "ads": [
+        {
+          "id": "2023-0156",
+          "d": "Pack valve flow control unit fatigue crack",
+          "dt": "2023-03-15"
+        },
+        {
+          "id": "2022-0089",
+          "d": "ACM bearing wear — repetitive inspection",
+          "dt": "2022-06-04"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Pack Valve",
+          "lr": true
+        },
+        {
+          "name": "ACM",
+          "lr": true
+        },
+        {
+          "name": "Heat Exchanger",
+          "lr": false
+        },
+        {
+          "name": "Ozone Converter",
+          "lr": false
+        },
+        {
+          "name": "Temp Controller",
+          "lr": false
+        },
+        {
+          "name": "On-Condition",
+          "lr": false
+        }
+      ]
+    },
+    "22": {
+      "title": "Auto Flight",
+      "sub": "Avionics / Software",
+      "shop": "Avionics",
+      "int": "OC",
+      "price": "$$$",
+      "ad": "8",
+      "desc": "Controls autopilot, autothrust, and flight management via FMGC and FCU. Software updates are the most common maintenance action — no physical removal required.",
+      "ads": [
+        {
+          "id": "2023-0201",
+          "d": "FCU software — altitude preselection anomaly in RVSM",
+          "dt": "2023-01-22"
+        },
+        {
+          "id": "2021-0133",
+          "d": "FMGC RAM module — latent data corruption",
+          "dt": "2021-09-10"
+        }
+      ],
+      "tags": [
+        {
+          "name": "FCU",
+          "lr": true
+        },
+        {
+          "name": "FMGC",
+          "lr": true
+        },
+        {
+          "name": "FAC",
+          "lr": false
+        },
+        {
+          "name": "ELAC",
+          "lr": false
+        },
+        {
+          "name": "SEC",
+          "lr": false
+        },
+        {
+          "name": "Avionics Shop",
+          "lr": false
+        }
+      ]
+    },
+    "23": {
+      "title": "Communications",
+      "sub": "RF / Digital",
+      "shop": "Avionics",
+      "int": "OC",
+      "price": "$$",
+      "ad": "6",
+      "desc": "VHF/HF radios, ACARS, SATCOM, and CVR. VHF transceivers are the most frequently removed LRU. ACARS links the aircraft to airline ops in real time.",
+      "ads": [
+        {
+          "id": "2022-0310",
+          "d": "VHF transceiver connector corrosion",
+          "dt": "2022-11-03"
+        },
+        {
+          "id": "2021-0098",
+          "d": "ACARS MU firmware — CPDLC message loss",
+          "dt": "2021-05-17"
+        }
+      ],
+      "tags": [
+        {
+          "name": "VHF Radio",
+          "lr": true
+        },
+        {
+          "name": "HF Transceiver",
+          "lr": true
+        },
+        {
+          "name": "SELCAL",
+          "lr": false
+        },
+        {
+          "name": "CVR",
+          "lr": false
+        },
+        {
+          "name": "ACARS MU",
+          "lr": false
+        },
+        {
+          "name": "SATCOM",
+          "lr": false
+        }
+      ]
+    },
+    "24": {
+      "title": "Electrical Power",
+      "sub": "AC / DC Systems",
+      "shop": "Electrical",
+      "int": "OC/HT",
+      "price": "$$",
+      "ad": "9",
+      "desc": "IDGs provide primary AC power. TR units convert AC to 28V DC. IDG oil leaks are the most common unscheduled removal cause on the A320.",
+      "ads": [
+        {
+          "id": "2023-0088",
+          "d": "IDG oil leak — check valve failure in disconnect",
+          "dt": "2023-02-07"
+        },
+        {
+          "id": "2022-0201",
+          "d": "TR unit overtemp — diode bridge degradation",
+          "dt": "2022-08-29"
+        }
+      ],
+      "tags": [
+        {
+          "name": "IDG",
+          "lr": true
+        },
+        {
+          "name": "TR Unit",
+          "lr": true
+        },
+        {
+          "name": "Battery",
+          "lr": false
+        },
+        {
+          "name": "Static Inverter",
+          "lr": false
+        },
+        {
+          "name": "BPCU",
+          "lr": false
+        },
+        {
+          "name": "GCU",
+          "lr": false
+        }
+      ]
+    },
+    "25": {
+      "title": "Equipment & Furnishings",
+      "sub": "Mechanical / Composite",
+      "shop": "Cabin Shop",
+      "int": "OC",
+      "price": "$",
+      "ad": "4",
+      "desc": "Seats, galleys, lavatories, overhead bins, and emergency equipment. High volume due to cabin wear and refurb cycles. IFE-integrated seats are increasingly complex.",
+      "ads": [
+        {
+          "id": "2022-0044",
+          "d": "Seat track fitting crack — repetitive inspection",
+          "dt": "2022-02-12"
+        },
+        {
+          "id": "2020-0188",
+          "d": "Emergency slide release mechanism binding",
+          "dt": "2020-10-09"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Seats",
+          "lr": true
+        },
+        {
+          "name": "Galleys",
+          "lr": true
+        },
+        {
+          "name": "Lavatories",
+          "lr": false
+        },
+        {
+          "name": "Overhead Bins",
+          "lr": false
+        },
+        {
+          "name": "ELT",
+          "lr": false
+        },
+        {
+          "name": "Slide Raft",
+          "lr": false
+        }
+      ]
+    },
+    "26": {
+      "title": "Fire Protection",
+      "sub": "Detection / Suppression",
+      "shop": "Avionics/Mech.",
+      "int": "HT",
+      "price": "$$",
+      "ad": "7",
+      "desc": "Detects and suppresses fires in APU, cargo holds, and lavatories via continuous loop sensors. Most components are Hard Time — replaced at fixed intervals.",
+      "ads": [
+        {
+          "id": "2023-0099",
+          "d": "Cargo smoke detector sensitivity drift",
+          "dt": "2023-04-04"
+        },
+        {
+          "id": "2021-0177",
+          "d": "Fire extinguisher bottle pressure loss",
+          "dt": "2021-07-22"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Fire Detector Loop",
+          "lr": true
+        },
+        {
+          "name": "Smoke Detector",
+          "lr": true
+        },
+        {
+          "name": "Halon Bottle",
+          "lr": false
+        },
+        {
+          "name": "Squib",
+          "lr": false
+        },
+        {
+          "name": "FDAU",
+          "lr": false
+        },
+        {
+          "name": "Hard Time",
+          "lr": false
+        }
+      ]
+    },
+    "27": {
+      "title": "Flight Controls",
+      "sub": "Hydraulic / FBW",
+      "shop": "Hydraulic",
+      "int": "OC/HT",
+      "price": "$$$",
+      "ad": "21",
+      "desc": "Primary and secondary flight surfaces via fly-by-wire computers (ELAC, SEC, FAC). Highest AD-density system. Actuator seal degradation and bushing wear are the most common failure modes.",
+      "ads": [
+        {
+          "id": "2024-0042",
+          "d": "Aileron actuator seal degradation — bypass check",
+          "dt": "2024-01-10"
+        },
+        {
+          "id": "2023-0299",
+          "d": "Elevator servo control jamming — bushing wear",
+          "dt": "2023-10-14"
+        }
+      ],
+      "tags": [
+        {
+          "name": "ELAC",
+          "lr": true
+        },
+        {
+          "name": "SEC",
+          "lr": true
+        },
+        {
+          "name": "Aileron Actuator",
+          "lr": false
+        },
+        {
+          "name": "Elevator Actuator",
+          "lr": false
+        },
+        {
+          "name": "Rudder PCU",
+          "lr": false
+        },
+        {
+          "name": "SFCC",
+          "lr": false
+        },
+        {
+          "name": "Spoiler",
+          "lr": false
+        }
+      ]
+    },
+    "28": {
+      "title": "Fuel",
+      "sub": "Mechanical / Electrical",
+      "shop": "Fuel Shop",
+      "int": "HT/OC",
+      "price": "$$",
+      "ad": "15",
+      "desc": "Three tanks: left wing, right wing, center. Pump impeller cracking and FQMS probe bonding failures are the most safety-critical defect modes.",
+      "ads": [
+        {
+          "id": "2023-0177",
+          "d": "Fuel pump impeller cracking — ultrasonic inspection",
+          "dt": "2023-06-22"
+        },
+        {
+          "id": "2022-0144",
+          "d": "FQMS probe bonding failure — ignition source risk",
+          "dt": "2022-04-18"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Boost Pump",
+          "lr": true
+        },
+        {
+          "name": "FQMS Probe",
+          "lr": true
+        },
+        {
+          "name": "Crossfeed Valve",
+          "lr": false
+        },
+        {
+          "name": "Refuel Panel",
+          "lr": false
+        },
+        {
+          "name": "Level Sensor",
+          "lr": false
+        }
+      ]
+    },
+    "29": {
+      "title": "Hydraulic Power",
+      "sub": "Hydraulic / Mechanical",
+      "shop": "Hydraulic",
+      "int": "OC",
+      "price": "$$$",
+      "ad": "11",
+      "desc": "Three independent systems (Green, Blue, Yellow) at 3,000 PSI. PTU allows cross-system pressurization without fluid transfer. Contamination and seal degradation are primary drivers.",
+      "ads": [
+        {
+          "id": "2023-0244",
+          "d": "EDP case drain filter bypass — contamination risk",
+          "dt": "2023-09-01"
+        },
+        {
+          "id": "2022-0305",
+          "d": "PTU shuttle valve wear — pressure fluctuation",
+          "dt": "2022-12-11"
+        }
+      ],
+      "tags": [
+        {
+          "name": "EDP",
+          "lr": true
+        },
+        {
+          "name": "EMP",
+          "lr": true
+        },
+        {
+          "name": "PTU",
+          "lr": false
+        },
+        {
+          "name": "Reservoir",
+          "lr": false
+        },
+        {
+          "name": "Accumulator",
+          "lr": false
+        },
+        {
+          "name": "Pressure Filter",
+          "lr": false
+        }
+      ]
+    },
+    "30": {
+      "title": "Ice & Rain Protection",
+      "sub": "Pneumatic / Electrical",
+      "shop": "Pneum./Avionics",
+      "int": "OC",
+      "price": "$$",
+      "ad": "7",
+      "desc": "Wing leading edge anti-ice via hot bleed air, probes via electrical heaters. WAI valve faults can be silent — system appears active but provides no protection.",
+      "ads": [
+        {
+          "id": "2022-0189",
+          "d": "Wing anti-ice valve stuck closed — BITE not reported",
+          "dt": "2022-07-03"
+        },
+        {
+          "id": "2021-0200",
+          "d": "TAT probe water ingress — erroneous temperature",
+          "dt": "2021-10-25"
+        }
+      ],
+      "tags": [
+        {
+          "name": "WAI Valve",
+          "lr": true
+        },
+        {
+          "name": "TAT Probe",
+          "lr": true
+        },
+        {
+          "name": "Pitot Probe",
+          "lr": false
+        },
+        {
+          "name": "Windshield Heater",
+          "lr": false
+        },
+        {
+          "name": "AOA Sensor",
+          "lr": false
+        }
+      ]
+    },
+    "31": {
+      "title": "Indicating & Recording",
+      "sub": "Avionics / Digital",
+      "shop": "Avionics",
+      "int": "OC",
+      "price": "$$",
+      "ad": "5",
+      "desc": "EFIS and ECAM display system. ECAM monitors all aircraft systems and alerts crew. FDR mandatory for accident investigation. Display Units are frequently replaced due to pixel degradation.",
+      "ads": [
+        {
+          "id": "2023-0055",
+          "d": "ECAM display unit pixel degradation",
+          "dt": "2023-02-14"
+        },
+        {
+          "id": "2021-0309",
+          "d": "FDR sampling rate error — compliance gap",
+          "dt": "2021-12-05"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Display Unit",
+          "lr": true
+        },
+        {
+          "name": "ECAM",
+          "lr": true
+        },
+        {
+          "name": "FDR",
+          "lr": false
+        },
+        {
+          "name": "DFDRS",
+          "lr": false
+        },
+        {
+          "name": "SDAC",
+          "lr": false
+        },
+        {
+          "name": "Clock",
+          "lr": false
+        }
+      ]
+    },
+    "33": {
+      "title": "Lights",
+      "sub": "Electrical / LED",
+      "shop": "Electrical/Cabin",
+      "int": "OC/HT",
+      "price": "$",
+      "ad": "3",
+      "desc": "Navigation lights, landing lights, strobes, cabin LEDs, emergency floor path lighting. Emergency exit lighting is Hard Time due to safety criticality.",
+      "ads": [
+        {
+          "id": "2022-0071",
+          "d": "Emergency exit light battery below limits",
+          "dt": "2022-03-18"
+        },
+        {
+          "id": "2020-0133",
+          "d": "Wing tip nav light water ingress",
+          "dt": "2020-06-03"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Nav Light",
+          "lr": true
+        },
+        {
+          "name": "Strobe",
+          "lr": true
+        },
+        {
+          "name": "Landing Light",
+          "lr": false
+        },
+        {
+          "name": "Cabin LED",
+          "lr": false
+        },
+        {
+          "name": "Emergency Light",
+          "lr": false
+        }
+      ]
+    },
+    "34": {
+      "title": "Navigation",
+      "sub": "Avionics / RF",
+      "shop": "Avionics",
+      "int": "OC",
+      "price": "$$$",
+      "ad": "18",
+      "desc": "ADIRU for position/attitude, ILS for precision approach, TCAS for traffic avoidance. Radio Altimeter critical for CATIII autoland. ADIRU laser gyro drift is the most expensive removal driver.",
+      "ads": [
+        {
+          "id": "2024-0011",
+          "d": "IRS laser gyro drift exceeds limits",
+          "dt": "2024-01-05"
+        },
+        {
+          "id": "2023-0190",
+          "d": "Radio altimeter antenna cable chafing",
+          "dt": "2023-07-28"
+        }
+      ],
+      "tags": [
+        {
+          "name": "ADIRU",
+          "lr": true
+        },
+        {
+          "name": "ILS Receiver",
+          "lr": true
+        },
+        {
+          "name": "VOR/DME",
+          "lr": false
+        },
+        {
+          "name": "TCAS Computer",
+          "lr": false
+        },
+        {
+          "name": "Radio Altimeter",
+          "lr": false
+        },
+        {
+          "name": "GPS",
+          "lr": false
+        },
+        {
+          "name": "MMR",
+          "lr": false
+        }
+      ]
+    },
+    "35": {
+      "title": "Oxygen",
+      "sub": "High-Pressure / Chemical",
+      "shop": "Oxygen Shop",
+      "int": "HT",
+      "price": "$$",
+      "ad": "5",
+      "desc": "Crew oxygen from high-pressure cylinders; passenger oxygen from chemical perchlorate candles. Cylinders have fixed hydrostatic test interval.",
+      "ads": [
+        {
+          "id": "2023-0041",
+          "d": "Crew O2 cylinder hydrostatic test overdue",
+          "dt": "2023-02-10"
+        },
+        {
+          "id": "2021-0088",
+          "d": "Passenger mask deployment binding",
+          "dt": "2021-04-30"
+        }
+      ],
+      "tags": [
+        {
+          "name": "O2 Cylinder",
+          "lr": true
+        },
+        {
+          "name": "Regulator",
+          "lr": true
+        },
+        {
+          "name": "Crew Mask",
+          "lr": false
+        },
+        {
+          "name": "Passenger Candle",
+          "lr": false
+        },
+        {
+          "name": "Pressure Indicator",
+          "lr": false
+        },
+        {
+          "name": "Hard Time",
+          "lr": false
+        }
+      ]
+    },
+    "36": {
+      "title": "Pneumatic",
+      "sub": "Bleed Air Systems",
+      "shop": "Pneumatic",
+      "int": "OC",
+      "price": "$$",
+      "ad": "9",
+      "desc": "Manages hot high-pressure bleed air feeding Air Conditioning, pressurization, wing anti-ice, and engine starting. PRSOV is the key control component.",
+      "ads": [
+        {
+          "id": "2023-0122",
+          "d": "Bleed duct thermal sleeve disbonding — FOD risk",
+          "dt": "2023-05-02"
+        },
+        {
+          "id": "2022-0067",
+          "d": "PRSOV micro-switch — erroneous indication",
+          "dt": "2022-03-19"
+        }
+      ],
+      "tags": [
+        {
+          "name": "PRSOV",
+          "lr": true
+        },
+        {
+          "name": "HPRSOV",
+          "lr": true
+        },
+        {
+          "name": "Bleed Valve",
+          "lr": false
+        },
+        {
+          "name": "FAV",
+          "lr": false
+        },
+        {
+          "name": "Bleed Duct",
+          "lr": false
+        },
+        {
+          "name": "Overheat Detector",
+          "lr": false
+        }
+      ]
+    },
+    "38": {
+      "title": "Water & Waste",
+      "sub": "Plumbing / Mechanical",
+      "shop": "Cabin Shop",
+      "int": "OC",
+      "price": "$",
+      "ad": "2",
+      "desc": "Potable water supply and vacuum waste collection. Plumbing leaks and waste motor failures are most common.",
+      "ads": [
+        {
+          "id": "2022-0198",
+          "d": "Waste drain valve corrosion — leakage risk",
+          "dt": "2022-08-07"
+        },
+        {
+          "id": "2020-0055",
+          "d": "Water heater element failure — scalding risk",
+          "dt": "2020-03-14"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Water Tank",
+          "lr": true
+        },
+        {
+          "name": "Waste Tank",
+          "lr": true
+        },
+        {
+          "name": "Vacuum Generator",
+          "lr": false
+        },
+        {
+          "name": "Flush Valve",
+          "lr": false
+        },
+        {
+          "name": "Water Heater",
+          "lr": false
+        }
+      ]
+    },
+    "44": {
+      "title": "Cabin Systems",
+      "sub": "Digital / Electrical",
+      "shop": "Avionics/Cabin",
+      "int": "OC",
+      "price": "$$",
+      "ad": "4",
+      "desc": "PA system, IFE, cabin lighting, crew call. CIDS is the central A320 controller. IFE seat boxes are highest-volume removal item due to passenger wear.",
+      "ads": [
+        {
+          "id": "2023-0077",
+          "d": "CIDS software — PA priority logic error in emergency",
+          "dt": "2023-03-28"
+        },
+        {
+          "id": "2021-0244",
+          "d": "IFE seat box USB port arcing — fire risk",
+          "dt": "2021-11-16"
+        }
+      ],
+      "tags": [
+        {
+          "name": "CIDS",
+          "lr": true
+        },
+        {
+          "name": "PA Amplifier",
+          "lr": true
+        },
+        {
+          "name": "IFE Server",
+          "lr": false
+        },
+        {
+          "name": "Seat Box",
+          "lr": false
+        },
+        {
+          "name": "Cabin Interphone",
+          "lr": false
+        }
+      ]
+    },
+    "45": {
+      "title": "Central Maintenance",
+      "sub": "Avionics / Software",
+      "shop": "Avionics",
+      "int": "OC",
+      "price": "$$$",
+      "ad": "3",
+      "desc": "FDIMU/CMC collects fault data from all systems. Accessed via MCDU as CFDS on A320. Maintenance crews pull fault codes before component removal.",
+      "ads": [
+        {
+          "id": "2023-0031",
+          "d": "FDIMU software — wrong fault isolation for hydraulic",
+          "dt": "2023-01-19"
+        },
+        {
+          "id": "2021-0091",
+          "d": "MCDU display contrast below minimum",
+          "dt": "2021-05-07"
+        }
+      ],
+      "tags": [
+        {
+          "name": "FDIMU",
+          "lr": true
+        },
+        {
+          "name": "MCDU",
+          "lr": true
+        },
+        {
+          "name": "CFDS",
+          "lr": false
+        },
+        {
+          "name": "CMC",
+          "lr": false
+        },
+        {
+          "name": "Data Loader",
+          "lr": false
+        }
+      ]
+    },
+    "46": {
+      "title": "Information Systems",
+      "sub": "Digital / Network",
+      "shop": "Avionics",
+      "int": "OC",
+      "price": "$$",
+      "ad": "3",
+      "desc": "EFB infrastructure, airport moving map, ARINC 429/629 data buses. Cybersecurity considerations increasingly drive AD activity in this domain.",
+      "ads": [
+        {
+          "id": "2023-0018",
+          "d": "EFB server — corrupted nav database loading",
+          "dt": "2023-01-08"
+        },
+        {
+          "id": "2022-0250",
+          "d": "Network switch — data bus access vulnerability",
+          "dt": "2022-09-21"
+        }
+      ],
+      "tags": [
+        {
+          "name": "EFB Server",
+          "lr": true
+        },
+        {
+          "name": "ARINC Switch",
+          "lr": true
+        },
+        {
+          "name": "Data Bus",
+          "lr": false
+        },
+        {
+          "name": "Network Router",
+          "lr": false
+        }
+      ]
+    },
+    "49": {
+      "title": "APU",
+      "sub": "Gas Turbine / Electrical",
+      "shop": "APU Shop",
+      "int": "HT",
+      "price": "$$$$",
+      "ad": "14",
+      "desc": "GTCP 36-300 gas turbine in tail cone. Shop visits comparable in cost to a minor engine event. Turbine blade creep and oil system degradation are primary removal drivers.",
+      "ads": [
+        {
+          "id": "2023-0333",
+          "d": "GTCP 36-300 turbine blade creep — borescope",
+          "dt": "2023-11-17"
+        },
+        {
+          "id": "2022-0278",
+          "d": "APU ECB software — erratic start sequence",
+          "dt": "2022-10-06"
+        }
+      ],
+      "tags": [
+        {
+          "name": "GTCP 36-300",
+          "lr": true
+        },
+        {
+          "name": "ECB",
+          "lr": true
+        },
+        {
+          "name": "Load Control Valve",
+          "lr": false
+        },
+        {
+          "name": "APU Bleed Valve",
+          "lr": false
+        },
+        {
+          "name": "Fuel Control",
+          "lr": false
+        },
+        {
+          "name": "Hard Time",
+          "lr": false
+        }
+      ]
+    },
+    "52": {
+      "title": "Doors",
+      "sub": "Mechanical / Pneumatic",
+      "shop": "Structural/Cabin",
+      "int": "OC",
+      "price": "$$",
+      "ad": "6",
+      "desc": "Cabin doors are plug-type. Girt bar (slide arming) is safety-critical. Ground handling damage is the most frequent unscheduled maintenance cause.",
+      "ads": [
+        {
+          "id": "2023-0210",
+          "d": "Cabin door hinge fitting crack — stress corrosion",
+          "dt": "2023-08-24"
+        },
+        {
+          "id": "2021-0155",
+          "d": "Cargo door seal disbonding — pressurization risk",
+          "dt": "2021-06-12"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Cabin Door",
+          "lr": true
+        },
+        {
+          "name": "Cargo Door",
+          "lr": true
+        },
+        {
+          "name": "Door Seal",
+          "lr": false
+        },
+        {
+          "name": "Girt Bar",
+          "lr": false
+        },
+        {
+          "name": "Hinge Fitting",
+          "lr": false
+        },
+        {
+          "name": "Actuator",
+          "lr": false
+        }
+      ]
+    },
+    "56": {
+      "title": "Windows",
+      "sub": "Structural / Optical",
+      "shop": "Structural",
+      "int": "HT/OC",
+      "price": "$$",
+      "ad": "4",
+      "desc": "Multi-ply heated windshields as structural pressure vessel components. Delamination and ply separation are the key defect modes.",
+      "ads": [
+        {
+          "id": "2022-0330",
+          "d": "Windshield outer ply delamination",
+          "dt": "2022-12-12"
+        },
+        {
+          "id": "2021-0042",
+          "d": "Cockpit window heater failure — fogging risk",
+          "dt": "2021-01-28"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Windshield",
+          "lr": true
+        },
+        {
+          "name": "Cabin Window",
+          "lr": true
+        },
+        {
+          "name": "Heating Element",
+          "lr": false
+        },
+        {
+          "name": "Inner Ply",
+          "lr": false
+        },
+        {
+          "name": "Outer Ply",
+          "lr": false
+        }
+      ]
+    }
+  },
+  "b737": {
+    "21": {
+      "title": "Air Conditioning",
+      "sub": "Pneumatic / Electronic",
+      "shop": "Pneum.",
+      "int": "OC",
+      "price": "$$",
+      "ad": "10",
+      "desc": "Two ACMs fed by CFM56-7B bleed air. More mechanically conventional than A320 — less digital integration. Pack flow controllers and temperature control valves are primary removal items.",
+      "ads": [
+        {
+          "id": "2023-0188",
+          "d": "Pack flow control valve — seat wear causing bypass",
+          "dt": "2023-04-20"
+        },
+        {
+          "id": "2021-0244",
+          "d": "ACM turbine wheel crack — repetitive inspection",
+          "dt": "2021-08-14"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Pack Flow Control",
+          "lr": true
+        },
+        {
+          "name": "ACM",
+          "lr": true
+        },
+        {
+          "name": "Temp Control Valve",
+          "lr": false
+        },
+        {
+          "name": "Zone Controller",
+          "lr": false
+        },
+        {
+          "name": "On-Condition",
+          "lr": false
+        }
+      ]
+    },
+    "22": {
+      "title": "Auto Flight",
+      "sub": "Avionics / Conventional",
+      "shop": "Avionics",
+      "int": "OC",
+      "price": "$$$",
+      "ad": "6",
+      "desc": "Conventional (non-FBW) autopilot using FCC and MCP. Very different architecture from A320's FCU/FMGC. AFDS is the key system.",
+      "ads": [
+        {
+          "id": "2022-0301",
+          "d": "FCC software — altitude capture overshoot",
+          "dt": "2022-10-09"
+        },
+        {
+          "id": "2020-0188",
+          "d": "MCP encoder degradation — heading select drift",
+          "dt": "2020-07-03"
+        }
+      ],
+      "tags": [
+        {
+          "name": "FCC",
+          "lr": true
+        },
+        {
+          "name": "MCP",
+          "lr": true
+        },
+        {
+          "name": "AFDS",
+          "lr": false
+        },
+        {
+          "name": "FMC",
+          "lr": false
+        },
+        {
+          "name": "SMYD",
+          "lr": false
+        },
+        {
+          "name": "Avionics Shop",
+          "lr": false
+        }
+      ]
+    },
+    "23": {
+      "title": "Communications",
+      "sub": "RF / Digital",
+      "shop": "Avionics",
+      "int": "OC",
+      "price": "$$",
+      "ad": "5",
+      "desc": "Collins or Honeywell radio suites. VHF transceiver removal rates similar to A320. SATCOM fitment depends on airline configuration.",
+      "ads": [
+        {
+          "id": "2022-0198",
+          "d": "VHF radio cooling fan failure — overtemp risk",
+          "dt": "2022-08-11"
+        },
+        {
+          "id": "2020-0311",
+          "d": "CVR underwater locator beacon battery expiry",
+          "dt": "2020-12-22"
+        }
+      ],
+      "tags": [
+        {
+          "name": "VHF Radio",
+          "lr": true
+        },
+        {
+          "name": "HF Transceiver",
+          "lr": true
+        },
+        {
+          "name": "CVR",
+          "lr": false
+        },
+        {
+          "name": "ACARS MU",
+          "lr": false
+        },
+        {
+          "name": "SATCOM",
+          "lr": false
+        }
+      ]
+    },
+    "24": {
+      "title": "Electrical Power",
+      "sub": "AC / DC Systems",
+      "shop": "Electrical",
+      "int": "OC/HT",
+      "price": "$$",
+      "ad": "8",
+      "desc": "Simpler two-bus architecture vs A320's three-bus system. IDG disconnect solenoid failures common on older NG frames due to heat cycling.",
+      "ads": [
+        {
+          "id": "2023-0044",
+          "d": "IDG disconnect solenoid wear — non-commanded disconnect",
+          "dt": "2023-02-15"
+        },
+        {
+          "id": "2021-0177",
+          "d": "Battery charger overtemp protection — replacement",
+          "dt": "2021-06-30"
+        }
+      ],
+      "tags": [
+        {
+          "name": "IDG",
+          "lr": true
+        },
+        {
+          "name": "TR Unit",
+          "lr": true
+        },
+        {
+          "name": "Battery",
+          "lr": false
+        },
+        {
+          "name": "BPCU",
+          "lr": false
+        },
+        {
+          "name": "APU Generator",
+          "lr": false
+        }
+      ]
+    },
+    "25": {
+      "title": "Equipment & Furnishings",
+      "sub": "Mechanical / Composite",
+      "shop": "Cabin Shop",
+      "int": "OC",
+      "price": "$",
+      "ad": "3",
+      "desc": "More standardized cabin than A320, fewer IFE-integrated variants. Ground handling damage to seat tracks is common.",
+      "ads": [
+        {
+          "id": "2021-0099",
+          "d": "Seat leg attachment fitting fatigue",
+          "dt": "2021-03-18"
+        },
+        {
+          "id": "2019-0244",
+          "d": "Overhead bin latch — premature opening",
+          "dt": "2019-09-09"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Seats",
+          "lr": true
+        },
+        {
+          "name": "Galleys",
+          "lr": true
+        },
+        {
+          "name": "Lavatories",
+          "lr": false
+        },
+        {
+          "name": "Overhead Bins",
+          "lr": false
+        },
+        {
+          "name": "ELT",
+          "lr": false
+        },
+        {
+          "name": "Slide Raft",
+          "lr": false
+        }
+      ]
+    },
+    "26": {
+      "title": "Fire Protection",
+      "sub": "Detection / Suppression",
+      "shop": "Avionics/Mech.",
+      "int": "HT",
+      "price": "$$",
+      "ad": "6",
+      "desc": "Kidde continuous element detection loops. Halon suppression in engine nacelles and APU bay. All fire system components are Hard Time.",
+      "ads": [
+        {
+          "id": "2022-0244",
+          "d": "Fire detection loop — continuity check failure",
+          "dt": "2022-09-28"
+        },
+        {
+          "id": "2020-0144",
+          "d": "Engine extinguisher bottle pressure loss",
+          "dt": "2020-05-15"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Detection Loop",
+          "lr": true
+        },
+        {
+          "name": "Smoke Detector",
+          "lr": true
+        },
+        {
+          "name": "Halon Bottle",
+          "lr": false
+        },
+        {
+          "name": "Squib",
+          "lr": false
+        },
+        {
+          "name": "Fire Control Panel",
+          "lr": false
+        },
+        {
+          "name": "Hard Time",
+          "lr": false
+        }
+      ]
+    },
+    "27": {
+      "title": "Flight Controls",
+      "sub": "Hydraulic / Mechanical",
+      "shop": "Hydraulic",
+      "int": "OC/HT",
+      "price": "$$$",
+      "ad": "19",
+      "desc": "Conventional hydraulic-mechanical controls — NOT fly-by-wire. PCUs directly actuate ailerons, elevators, and rudder. Higher mechanical wear rates than A320 FBW system.",
+      "ads": [
+        {
+          "id": "2024-0033",
+          "d": "Aileron PCU seal leak — hydraulic fluid loss",
+          "dt": "2024-01-08"
+        },
+        {
+          "id": "2023-0211",
+          "d": "Rudder PCU internal bypass — yaw response delay",
+          "dt": "2023-08-22"
+        }
+      ],
+      "tags": [
+        {
+          "name": "PCU",
+          "lr": true
+        },
+        {
+          "name": "SMYD",
+          "lr": true
+        },
+        {
+          "name": "ACE",
+          "lr": false
+        },
+        {
+          "name": "Aileron PCU",
+          "lr": false
+        },
+        {
+          "name": "Elevator PCU",
+          "lr": false
+        },
+        {
+          "name": "Rudder PCU",
+          "lr": false
+        }
+      ]
+    },
+    "28": {
+      "title": "Fuel",
+      "sub": "Mechanical / Electrical",
+      "shop": "Fuel Shop",
+      "int": "HT/OC",
+      "price": "$$",
+      "ad": "14",
+      "desc": "Center tank plus wing tanks. Center tank pump wiring issues have been a recurring AD focus since TWA 800. Very stringent inspection standards.",
+      "ads": [
+        {
+          "id": "2023-0155",
+          "d": "Center tank pump wiring chafing — ignition risk",
+          "dt": "2023-05-10"
+        },
+        {
+          "id": "2022-0088",
+          "d": "FQIS probe bonding — resistivity check required",
+          "dt": "2022-03-14"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Boost Pump",
+          "lr": true
+        },
+        {
+          "name": "FQIS Probe",
+          "lr": true
+        },
+        {
+          "name": "Center Tank Pump",
+          "lr": false
+        },
+        {
+          "name": "Crossfeed Valve",
+          "lr": false
+        }
+      ]
+    },
+    "29": {
+      "title": "Hydraulic Power",
+      "sub": "Hydraulic / Mechanical",
+      "shop": "Hydraulic",
+      "int": "OC",
+      "price": "$$$",
+      "ad": "9",
+      "desc": "Two systems (A and B) at 3,000 PSI. No PTU — standby system is electric pump based. Simpler than A320's three-system setup but less redundancy.",
+      "ads": [
+        {
+          "id": "2022-0311",
+          "d": "EDP case seal — fluid loss to engine bay",
+          "dt": "2022-12-05"
+        },
+        {
+          "id": "2021-0188",
+          "d": "Standby pump motor brush wear — reduced output",
+          "dt": "2021-04-28"
+        }
+      ],
+      "tags": [
+        {
+          "name": "EDP",
+          "lr": true
+        },
+        {
+          "name": "Electric Motor Pump",
+          "lr": true
+        },
+        {
+          "name": "Standby Pump",
+          "lr": false
+        },
+        {
+          "name": "Reservoir",
+          "lr": false
+        },
+        {
+          "name": "Accumulator",
+          "lr": false
+        }
+      ]
+    },
+    "30": {
+      "title": "Ice & Rain Protection",
+      "sub": "Pneumatic / Electrical",
+      "shop": "Pneum./Avionics",
+      "int": "OC",
+      "price": "$$",
+      "ad": "6",
+      "desc": "Wing anti-ice via bleed air; nacelle anti-ice for engine inlet cowls. No windshield bleed — electrical heating only. Pitot/static and TAT probes electrically heated.",
+      "ads": [
+        {
+          "id": "2022-0144",
+          "d": "Nacelle anti-ice valve — stuck closed in icing",
+          "dt": "2022-06-20"
+        },
+        {
+          "id": "2021-0055",
+          "d": "Pitot tube heating element — open circuit",
+          "dt": "2021-02-11"
+        }
+      ],
+      "tags": [
+        {
+          "name": "WAI Valve",
+          "lr": true
+        },
+        {
+          "name": "Nacelle AI Valve",
+          "lr": true
+        },
+        {
+          "name": "TAT Probe",
+          "lr": false
+        },
+        {
+          "name": "Pitot Probe",
+          "lr": false
+        },
+        {
+          "name": "Windshield Heater",
+          "lr": false
+        }
+      ]
+    },
+    "31": {
+      "title": "Indicating & Recording",
+      "sub": "Avionics / Digital",
+      "shop": "Avionics",
+      "int": "OC",
+      "price": "$$",
+      "ad": "4",
+      "desc": "EICAS is Boeing's equivalent of A320's ECAM. Honeywell or Collins display units. DU pixel degradation is the primary removal driver.",
+      "ads": [
+        {
+          "id": "2022-0244",
+          "d": "EICAS display unit — pixel dropout in warning area",
+          "dt": "2022-09-30"
+        },
+        {
+          "id": "2020-0188",
+          "d": "FDR parameter dropouts — interface card failure",
+          "dt": "2020-08-19"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Display Unit",
+          "lr": true
+        },
+        {
+          "name": "EICAS",
+          "lr": true
+        },
+        {
+          "name": "FDR",
+          "lr": false
+        },
+        {
+          "name": "FDAU",
+          "lr": false
+        },
+        {
+          "name": "Clock",
+          "lr": false
+        }
+      ]
+    },
+    "33": {
+      "title": "Lights",
+      "sub": "Electrical / LED",
+      "shop": "Electrical/Cabin",
+      "int": "OC/HT",
+      "price": "$",
+      "ad": "2",
+      "desc": "Most 737-800 operators have retrofitted LED lighting. Emergency exit lighting is Hard Time. High volume, low cost.",
+      "ads": [
+        {
+          "id": "2021-0188",
+          "d": "Emergency exit light battery — below minimum",
+          "dt": "2021-07-22"
+        },
+        {
+          "id": "2019-0311",
+          "d": "Wing tip light corrosion — water ingress",
+          "dt": "2019-11-14"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Nav Light",
+          "lr": true
+        },
+        {
+          "name": "Strobe",
+          "lr": true
+        },
+        {
+          "name": "Landing Light",
+          "lr": false
+        },
+        {
+          "name": "Cabin LED",
+          "lr": false
+        },
+        {
+          "name": "Emergency Light",
+          "lr": false
+        }
+      ]
+    },
+    "34": {
+      "title": "Navigation",
+      "sub": "Avionics / RF",
+      "shop": "Avionics",
+      "int": "OC",
+      "price": "$$$",
+      "ad": "15",
+      "desc": "Honeywell IRS for position and attitude. TCAS II V7.1 required for all APAC operators. IRS gyro drift is the most expensive removal driver.",
+      "ads": [
+        {
+          "id": "2024-0008",
+          "d": "IRS laser gyro drift — replacement at threshold",
+          "dt": "2024-01-12"
+        },
+        {
+          "id": "2023-0144",
+          "d": "Radio altimeter antenna — cable shield breakdown",
+          "dt": "2023-05-18"
+        }
+      ],
+      "tags": [
+        {
+          "name": "IRS",
+          "lr": true
+        },
+        {
+          "name": "ILS Receiver",
+          "lr": true
+        },
+        {
+          "name": "VOR/DME",
+          "lr": false
+        },
+        {
+          "name": "TCAS Computer",
+          "lr": false
+        },
+        {
+          "name": "Radio Altimeter",
+          "lr": false
+        },
+        {
+          "name": "GPS",
+          "lr": false
+        }
+      ]
+    },
+    "35": {
+      "title": "Oxygen",
+      "sub": "High-Pressure / Chemical",
+      "shop": "Oxygen Shop",
+      "int": "HT",
+      "price": "$$",
+      "ad": "4",
+      "desc": "Same architecture as A320: crew high-pressure cylinders, passenger chemical candles. Slightly fewer passenger mask drops per zone due to narrower cabin.",
+      "ads": [
+        {
+          "id": "2022-0199",
+          "d": "Crew O2 cylinder hydrostatic test interval",
+          "dt": "2022-09-03"
+        },
+        {
+          "id": "2020-0144",
+          "d": "Passenger mask retainer — deployment resistance",
+          "dt": "2020-03-28"
+        }
+      ],
+      "tags": [
+        {
+          "name": "O2 Cylinder",
+          "lr": true
+        },
+        {
+          "name": "Regulator",
+          "lr": true
+        },
+        {
+          "name": "Crew Mask",
+          "lr": false
+        },
+        {
+          "name": "Passenger Candle",
+          "lr": false
+        },
+        {
+          "name": "Pressure Gauge",
+          "lr": false
+        },
+        {
+          "name": "Hard Time",
+          "lr": false
+        }
+      ]
+    },
+    "36": {
+      "title": "Pneumatic",
+      "sub": "Bleed Air Systems",
+      "shop": "Pneumatic",
+      "int": "OC",
+      "price": "$$",
+      "ad": "8",
+      "desc": "Bleed air from CFM56-7B. Simpler single-stage architecture than A320. PRSOV and HPRSOV are key control valves.",
+      "ads": [
+        {
+          "id": "2022-0188",
+          "d": "PRSOV valve body crack — bleed air leak",
+          "dt": "2022-07-14"
+        },
+        {
+          "id": "2021-0099",
+          "d": "Bleed duct clamp failure — hot air leak to bilge",
+          "dt": "2021-04-02"
+        }
+      ],
+      "tags": [
+        {
+          "name": "PRSOV",
+          "lr": true
+        },
+        {
+          "name": "Bleed Duct",
+          "lr": true
+        },
+        {
+          "name": "Overtemp Switch",
+          "lr": false
+        },
+        {
+          "name": "Stage 5 Valve",
+          "lr": false
+        }
+      ]
+    },
+    "38": {
+      "title": "Water & Waste",
+      "sub": "Plumbing / Mechanical",
+      "shop": "Cabin Shop",
+      "int": "OC",
+      "price": "$",
+      "ad": "2",
+      "desc": "Same functional architecture as A320. Fewer lavatories reduces overall system complexity. Plumbing leaks and waste motor failures most common.",
+      "ads": [
+        {
+          "id": "2022-0055",
+          "d": "Waste valve corrosion — leakage on ground",
+          "dt": "2022-05-10"
+        },
+        {
+          "id": "2019-0188",
+          "d": "Potable water line fitting — fatigue crack",
+          "dt": "2019-12-05"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Water Tank",
+          "lr": true
+        },
+        {
+          "name": "Waste Tank",
+          "lr": true
+        },
+        {
+          "name": "Vacuum Generator",
+          "lr": false
+        },
+        {
+          "name": "Flush Valve",
+          "lr": false
+        }
+      ]
+    },
+    "44": {
+      "title": "Cabin Systems",
+      "sub": "Digital / Electrical",
+      "shop": "Avionics/Cabin",
+      "int": "OC",
+      "price": "$$",
+      "ad": "3",
+      "desc": "Simpler cabin network than A320's CIDS. Many operators have retrofitted IFE post-delivery, creating complex maintenance situations.",
+      "ads": [
+        {
+          "id": "2022-0088",
+          "d": "PA amplifier output failure — volume loss",
+          "dt": "2022-04-28"
+        },
+        {
+          "id": "2020-0244",
+          "d": "IFE seat box — USB charging port arcing",
+          "dt": "2020-11-09"
+        }
+      ],
+      "tags": [
+        {
+          "name": "PA Amplifier",
+          "lr": true
+        },
+        {
+          "name": "IFE Server",
+          "lr": true
+        },
+        {
+          "name": "Seat Box",
+          "lr": false
+        },
+        {
+          "name": "Cabin Interphone",
+          "lr": false
+        }
+      ]
+    },
+    "45": {
+      "title": "Central Maintenance",
+      "sub": "Avionics / Software",
+      "shop": "Avionics",
+      "int": "OC",
+      "price": "$$$",
+      "ad": "2",
+      "desc": "CMC accessed via CDU. Boeing's BITE system is less integrated than A320's CFDS — more reliant on individual system BITE.",
+      "ads": [
+        {
+          "id": "2022-0188",
+          "d": "CMC software — incorrect LRU isolation",
+          "dt": "2022-01-14"
+        },
+        {
+          "id": "2020-0099",
+          "d": "CDU display failure — maintenance access limited",
+          "dt": "2020-07-30"
+        }
+      ],
+      "tags": [
+        {
+          "name": "CMC",
+          "lr": true
+        },
+        {
+          "name": "CDU",
+          "lr": true
+        },
+        {
+          "name": "BITE",
+          "lr": false
+        },
+        {
+          "name": "Data Loader",
+          "lr": false
+        }
+      ]
+    },
+    "46": {
+      "title": "Information Systems",
+      "sub": "Digital / Network",
+      "shop": "Avionics",
+      "int": "OC",
+      "price": "$$",
+      "ad": "2",
+      "desc": "737-800 was designed before modern connected aircraft standards — many information systems are retrofit rather than OEM-fitted.",
+      "ads": [
+        {
+          "id": "2023-0044",
+          "d": "EFB server firmware — GPS database corruption",
+          "dt": "2023-02-22"
+        },
+        {
+          "id": "2022-0155",
+          "d": "ARINC concentrator — intermittent data dropout",
+          "dt": "2022-06-18"
+        }
+      ],
+      "tags": [
+        {
+          "name": "EFB Server",
+          "lr": true
+        },
+        {
+          "name": "ARINC Switch",
+          "lr": true
+        },
+        {
+          "name": "Data Bus",
+          "lr": false
+        },
+        {
+          "name": "Network Router",
+          "lr": false
+        }
+      ]
+    },
+    "49": {
+      "title": "APU",
+      "sub": "Gas Turbine / Electrical",
+      "shop": "APU Shop",
+      "int": "HT",
+      "price": "$$$$",
+      "ad": "12",
+      "desc": "Honeywell GTCP 131-9B in the tail cone. Shop visit costs comparable to A320's GTCP 36-300. Oil consumption trending is the key on-wing health indicator.",
+      "ads": [
+        {
+          "id": "2023-0299",
+          "d": "GTCP 131-9B power turbine blade creep",
+          "dt": "2023-12-05"
+        },
+        {
+          "id": "2022-0144",
+          "d": "APU ECU software — erratic load control valve",
+          "dt": "2022-04-18"
+        }
+      ],
+      "tags": [
+        {
+          "name": "GTCP 131-9B",
+          "lr": true
+        },
+        {
+          "name": "ECU",
+          "lr": true
+        },
+        {
+          "name": "Load Control Valve",
+          "lr": false
+        },
+        {
+          "name": "APU Bleed Valve",
+          "lr": false
+        },
+        {
+          "name": "Hard Time",
+          "lr": false
+        }
+      ]
+    },
+    "52": {
+      "title": "Doors",
+      "sub": "Mechanical / Pneumatic",
+      "shop": "Structural/Cabin",
+      "int": "OC",
+      "price": "$$",
+      "ad": "5",
+      "desc": "Outward-opening plug doors. Overwing exit hatches unique to narrowbodies. Girt bar is safety-critical. Ground handling damage most frequent unscheduled cause.",
+      "ads": [
+        {
+          "id": "2023-0188",
+          "d": "Cabin door hinge — fretting corrosion inspection",
+          "dt": "2023-06-30"
+        },
+        {
+          "id": "2021-0099",
+          "d": "Cargo door seal — disbonding pressurization risk",
+          "dt": "2021-03-04"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Cabin Door",
+          "lr": true
+        },
+        {
+          "name": "Cargo Door",
+          "lr": true
+        },
+        {
+          "name": "Overwing Exit",
+          "lr": false
+        },
+        {
+          "name": "Door Seal",
+          "lr": false
+        },
+        {
+          "name": "Girt Bar",
+          "lr": false
+        }
+      ]
+    },
+    "56": {
+      "title": "Windows",
+      "sub": "Structural / Optical",
+      "shop": "Structural",
+      "int": "HT/OC",
+      "price": "$$",
+      "ad": "3",
+      "desc": "Similar windshield design to A320. Cabin window inner pane crazing is the most common finding.",
+      "ads": [
+        {
+          "id": "2022-0244",
+          "d": "Windshield delamination — ply separation",
+          "dt": "2022-10-09"
+        },
+        {
+          "id": "2020-0188",
+          "d": "Window heater element failure — fogging risk",
+          "dt": "2020-03-17"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Windshield",
+          "lr": true
+        },
+        {
+          "name": "Cabin Window",
+          "lr": true
+        },
+        {
+          "name": "Heating Element",
+          "lr": false
+        },
+        {
+          "name": "Inner Ply",
+          "lr": false
+        },
+        {
+          "name": "Transparency",
+          "lr": false
+        }
+      ]
+    }
+  },
+  "_meta": {
+    "software_ata": [
+      "22",
+      "23",
+      "24",
+      "31",
+      "45",
+      "46"
+    ]
+  }
+}
