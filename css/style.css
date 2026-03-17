@@ -72,6 +72,12 @@ h1{font-size:14px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;
 .no-ad-msg{font-size:12px;color:var(--mu);font-family:'Share Tech Mono',monospace;font-style:italic;padding:6px 0;letter-spacing:.03em;}
 .dot-label-el{opacity:0;transition:opacity .18s;}
 .dot-group:hover .dot-label-el{opacity:0.9;}
+
+/* Pull-up hint animation */
+@keyframes pullHintBounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes chevronSlide{0%{opacity:.3;transform:translateY(4px)}50%{opacity:1;transform:translateY(-2px)}100%{opacity:.3;transform:translateY(4px)}}
+.bs-pull-hint{display:none;}
+
 ::-webkit-scrollbar{width:3px;}::-webkit-scrollbar-track{background:var(--bg);}::-webkit-scrollbar-thumb{background:var(--bd);}
 
 /* ── BOTTOM SHEET (mobile only) ─────────────────────── */
@@ -89,7 +95,7 @@ h1{font-size:14px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;
   .zhint{display:none;}
   .dia{background:var(--bg);}
   .dia::before{background-size:30px 30px;}
-  .vctrl{top:8px;}
+  .vctrl{top:56px;}
 
   /* Bottom sheet */
   .bsheet{
@@ -110,10 +116,10 @@ h1{font-size:14px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;
 
   .bs-handle{
     display:flex;align-items:center;justify-content:center;
-    padding:10px 0 6px;flex-shrink:0;cursor:grab;
+    padding:20px 0 14px;flex-shrink:0;cursor:grab;
     -webkit-user-select:none;user-select:none;
   }
-  .bs-handle-bar{width:36px;height:4px;border-radius:2px;background:var(--bd);}
+  .bs-handle-bar{width:48px;height:5px;border-radius:3px;background:var(--bd);}
 
   .bs-header{
     display:flex;align-items:center;gap:8px;
@@ -122,7 +128,7 @@ h1{font-size:14px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;
   }
   .bs-title{
     font-family:'Share Tech Mono',monospace;font-size:12px;
-    color:var(--mu);letter-spacing:.18em;text-transform:uppercase;
+    color:#fff;letter-spacing:.18em;text-transform:uppercase;
     flex:1;
   }
   .bs-back{
@@ -165,4 +171,19 @@ h1{font-size:14px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;
     font-size:10px;color:var(--mu);font-family:'Share Tech Mono',monospace;
     pointer-events:none;white-space:nowrap;opacity:.6;
   }
+
+  /* Pull-up hint above bottom sheet */
+  .bs-pull-hint{
+    display:flex;align-items:center;justify-content:center;gap:6px;
+    position:fixed;bottom:calc(var(--bs-peek, 54px) + 6px);left:50%;transform:translateX(-50%);
+    font-size:11px;color:var(--mu);font-family:'Share Tech Mono',monospace;
+    pointer-events:none;white-space:nowrap;opacity:.7;z-index:99;
+    animation:pullHintBounce 2s ease-in-out infinite;
+    transition:opacity .4s;
+  }
+  .bs-pull-hint.hidden{opacity:0;pointer-events:none;}
+  .bs-pull-hint .chevrons{display:inline-flex;flex-direction:column;line-height:1;font-size:9px;color:var(--ac);}
+  .bs-pull-hint .chevrons span{animation:chevronSlide 1.2s ease-in-out infinite;}
+  .bs-pull-hint .chevrons span:nth-child(1){animation-delay:0s;}
+  .bs-pull-hint .chevrons span:nth-child(2){animation-delay:.2s;}
 }

@@ -158,14 +158,14 @@ function applyOverlay() {
       <line x1="${d.x}" y1="${d.y}" x2="${lnX2}" y2="${lnY2}" stroke="${cfg.c}" stroke-width="0.5" class="dot-label-el"/>
       <text x="${lx}" y="${ly}" text-anchor="${anc}" fill="${cfg.c}" font-family="Share Tech Mono,monospace" font-size="7.5" paint-order="stroke" stroke="#080c14" stroke-width="3" stroke-linejoin="round" class="dot-label-el">${d.l}</text>` : '';
       return `<g class="dot-group" style="cursor:pointer">
-      <circle cx="${d.x}" cy="${d.y}" r="18" fill="transparent" class="dot-hitarea"/>
-      <circle cx="${d.x}" cy="${d.y}" r="12" fill="${cfg.c}" fill-opacity="0.04">
-        <animate attributeName="r" values="8;14;8" dur="2.6s" begin="${dl}s" repeatCount="indefinite"/>
+      <circle cx="${d.x}" cy="${d.y}" r="22" fill="transparent" class="dot-hitarea"/>
+      <circle cx="${d.x}" cy="${d.y}" r="16" fill="${cfg.c}" fill-opacity="0.04">
+        <animate attributeName="r" values="10;18;10" dur="2.6s" begin="${dl}s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="${d.x}" cy="${d.y}" r="3" fill="${cfg.c}" fill-opacity="0.8">
-        <animate attributeName="r" values="2;4;2" dur="2.6s" begin="${dl}s" repeatCount="indefinite"/>
+      <circle cx="${d.x}" cy="${d.y}" r="5" fill="${cfg.c}" fill-opacity="0.8">
+        <animate attributeName="r" values="3.5;6;3.5" dur="2.6s" begin="${dl}s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="${d.x}" cy="${d.y}" r="1.5" fill="${cfg.c}"/>${labelMarkup}
+      <circle cx="${d.x}" cy="${d.y}" r="2.5" fill="${cfg.c}"/>${labelMarkup}
       </g>`;
     }).join('');
   }
@@ -351,9 +351,18 @@ function initBottomSheet() {
   if (!isMobile()) return;
   const bs = document.getElementById('bsheet');
   const handle = document.getElementById('bsHandle');
+  const pullHint = document.getElementById('bsPullHint');
   populateBsAta();
 
   let startY=0, startTranslate=0, sheetH=0, isDragging=false;
+  let hintHidden = false;
+
+  function hidePullHint() {
+    if (!hintHidden && pullHint) {
+      pullHint.classList.add('hidden');
+      hintHidden = true;
+    }
+  }
 
   function getTranslateY() {
     const m = new DOMMatrix(getComputedStyle(bs).transform);
@@ -366,6 +375,7 @@ function initBottomSheet() {
     startY = e.touches[0].clientY;
     startTranslate = getTranslateY();
     sheetH = bs.offsetHeight;
+    hidePullHint();
   }, {passive:true});
 
   document.addEventListener('touchmove', e => {
@@ -389,6 +399,7 @@ function initBottomSheet() {
   });
 
   handle.addEventListener('click', () => {
+    hidePullHint();
     if (bs.classList.contains('snap-full')) {
       bs.classList.remove('snap-full');
       bs.classList.add('snap-list');
@@ -482,6 +493,7 @@ function initTouchZP() {
   if (!isMobile()) return;
   const w = document.getElementById('cwrap');
   let lastDist = 0, touchDrag = false, tds = {x:0,y:0}, tot=0, tou=0;
+  let lastTapTime = 0;
 
   w.addEventListener('touchstart', e => {
     if (e.touches.length === 2) {
@@ -507,7 +519,21 @@ function initTouchZP() {
     }
   }, {passive:false});
 
-  w.addEventListener('touchend', () => { touchDrag = false; lastDist = 0; }, {passive:true});
+  w.addEventListener('touchend', e => {
+    // Double-tap to reset view
+    if (e.changedTouches.length === 1) {
+      const now = Date.now();
+      const dx = Math.abs(e.changedTouches[0].clientX - tds.x);
+      const dy = Math.abs(e.changedTouches[0].clientY - tds.y);
+      if (dx < 10 && dy < 10 && now - lastTapTime < 350) {
+        resetT();
+        lastTapTime = 0;
+      } else {
+        lastTapTime = now;
+      }
+    }
+    touchDrag = false; lastDist = 0;
+  }, {passive:true});
 }
 
 // ── INIT ──────────────────────────────────────────────────
